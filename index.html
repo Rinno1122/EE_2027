@@ -68,7 +68,7 @@
       to { transform: rotate(360deg); }
     }
     .animate-slow-orbit {
-      animation: slowOrbit 110s linear infinite;
+      animation: slowOrbit 183s linear infinite;
     }
     .solar-rays-rotator {
       transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
@@ -82,7 +82,7 @@
     }
     .radial-menu-node:hover,
     .radial-menu-node:focus-visible {
-      transform: translate(-50%, -50%) translateZ(92px) scale(1.08);
+      transform: translate(-50%, -50%) translateZ(85px) scale(1.05);
       z-index: 30;
     }
     .radial-node-active,
@@ -131,18 +131,18 @@
     .armillary-ring-1 {
       border: 1.5px solid rgba(253, 230, 138, 0.42);
       box-shadow: 0 0 18px rgba(245, 158, 11, 0.22), inset 0 0 14px rgba(245, 158, 11, 0.12);
-      animation: armillarySpin1 28s linear infinite;
+      animation: armillarySpin1 47s linear infinite;
     }
     .armillary-ring-2 {
       inset: 6%;
       border: 1px solid rgba(245, 158, 11, 0.34);
       box-shadow: 0 0 14px rgba(217, 119, 6, 0.18);
-      animation: armillarySpin2 38s linear infinite;
+      animation: armillarySpin2 63s linear infinite;
     }
     .armillary-ring-3 {
       inset: 14%;
       border: 1px dashed rgba(20, 184, 166, 0.38);
-      animation: armillarySpin3 48s linear infinite;
+      animation: armillarySpin3 80s linear infinite;
     }
     .armillary-bead {
       position: absolute;
@@ -155,8 +155,8 @@
       background: #FEF08A;
       box-shadow: 0 0 12px 3px rgba(245, 158, 11, 0.9);
     }
-    .armillary-boost .armillary-ring-1 { animation-duration: 7s; }
-    .armillary-boost .armillary-ring-2 { animation-duration: 9s; }
+    .armillary-boost .armillary-ring-1 { animation-duration: 11.7s; }
+    .armillary-boost .armillary-ring-2 { animation-duration: 15s; }
     @keyframes armillarySpin1 {
       0%   { transform: rotateX(68deg) rotateY(16deg) rotateZ(0deg); }
       100% { transform: rotateX(68deg) rotateY(16deg) rotateZ(360deg); }
@@ -177,7 +177,7 @@
     }
     .beam-core-active {
       stroke-dasharray: 28 92;
-      animation: rayPulseDash 0.85s linear infinite;
+      animation: rayPulseDash 1.42s linear infinite;
     }
 
     /* Variant 4: Deep Observatory Radial Vignette & Strict Single-Page Lock (Level 1 & 2) */
@@ -6329,8 +6329,8 @@
           const deltaPitch = rawPitch - baseBeta;
           const deltaRoll = rawRoll - baseGamma;
 
-          sensorTiltY = clampNum(deltaRoll * 0.62, -14, 14);
-          sensorTiltX = clampNum(-deltaPitch * 0.55, -12, 12);
+          sensorTiltY = clampNum(deltaRoll * 0.37, -8.4, 8.4);
+          sensorTiltX = clampNum(-deltaPitch * 0.33, -7.2, 7.2);
         }
 
         function attachGyroListener() {
@@ -6349,8 +6349,8 @@
             if (gyroActive) return;
             const nx = (e.clientX / window.innerWidth) * 2 - 1;
             const ny = (e.clientY / window.innerHeight) * 2 - 1;
-            sensorTiltY = nx * 7.5;
-            sensorTiltX = -ny * 6.5;
+            sensorTiltY = nx * 4.5;
+            sensorTiltX = -ny * 3.9;
           }, { passive: true });
 
           window.addEventListener('pointerleave', () => {
@@ -6391,7 +6391,7 @@
             return {
               angle: Math.random() * Math.PI * 2,
               radius: 70 + Math.random() * Math.max(cosmicCanvas.width, cosmicCanvas.height) * 0.56,
-              speed: (0.00018 + Math.random() * 0.00042) * depth,
+              speed: (0.00011 + Math.random() * 0.00025) * depth,
               size: (0.8 + Math.random() * 2.1) * depth,
               depth,
               alpha: 0.16 + Math.random() * 0.55,
@@ -6406,27 +6406,27 @@
         function animateStageVisuals(t) {
           if (currentLevel !== 3) {
             if (!prefersReducedMotion && radialSolarNav) {
-              // Strong, expressive 3D parallax right from page load; smoothly hands off to live gyro/cursor
+              // Calm 3D parallax (reduced 40%) across desktop cursor and Android/mobile gyroscope
               const ambientScale = gyroActive ? 0.25 : 1.0;
-              const ambientX = (Math.sin(t * 0.00095) * 9.0 + Math.sin(t * 0.00043) * 2.2) * ambientScale;
-              const ambientY = (Math.cos(t * 0.00078) * 11.2 + Math.cos(t * 0.00037) * 2.5) * ambientScale;
-              const goalX = clampNum(ambientX + sensorTiltX, -15, 15);
-              const goalY = clampNum(ambientY + sensorTiltY, -16, 16);
-              curTiltX += (goalX - curTiltX) * 0.095;
-              curTiltY += (goalY - curTiltY) * 0.095;
+              const ambientX = (Math.sin(t * 0.00057) * 5.4 + Math.sin(t * 0.00026) * 1.32) * ambientScale;
+              const ambientY = (Math.cos(t * 0.00047) * 6.72 + Math.cos(t * 0.00022) * 1.5) * ambientScale;
+              const goalX = clampNum(ambientX + sensorTiltX, -9, 9);
+              const goalY = clampNum(ambientY + sensorTiltY, -9.6, 9.6);
+              curTiltX += (goalX - curTiltX) * 0.06;
+              curTiltY += (goalY - curTiltY) * 0.06;
               radialSolarNav.style.transform = `rotateX(${curTiltX.toFixed(2)}deg) rotateY(${curTiltY.toFixed(2)}deg)`;
             }
 
             if (cctx && cosmicCanvas) {
               cctx.clearRect(0, 0, cosmicCanvas.width, cosmicCanvas.height);
-              const cx = cosmicCanvas.width * 0.5 + curTiltY * 1.4;
-              const cy = cosmicCanvas.height * 0.48 - curTiltX * 1.4;
+              const cx = cosmicCanvas.width * 0.5 + curTiltY * 0.84;
+              const cy = cosmicCanvas.height * 0.48 - curTiltX * 0.84;
               for (let i = 0; i < dustParticles.length; i++) {
                 const p = dustParticles[i];
                 if (!prefersReducedMotion) p.angle += p.speed;
                 const x = cx + Math.cos(p.angle) * p.radius;
                 const y = cy + Math.sin(p.angle) * p.radius * 0.72;
-                const twinkle = prefersReducedMotion ? 0.75 : (0.55 + 0.45 * Math.sin(t * 0.0014 + p.phase));
+                const twinkle = prefersReducedMotion ? 0.75 : (0.55 + 0.45 * Math.sin(t * 0.00084 + p.phase));
                 const a = p.alpha * twinkle;
                 cctx.beginPath();
                 cctx.arc(x, y, p.size, 0, Math.PI * 2);
@@ -6443,7 +6443,7 @@
 
         function spinSolarRays(stepDeg) {
           if (!solarRaysLayer) return;
-          solarRotationDeg += (stepDeg || 75);
+          solarRotationDeg += (stepDeg || 45);
           solarRaysLayer.style.transform = `rotate(${solarRotationDeg}deg)`;
           if (armillaryWrap && !prefersReducedMotion) {
             armillaryWrap.classList.add('armillary-boost');
@@ -6589,7 +6589,7 @@
 
             el.addEventListener('click', () => {
               setRayHover(false);
-              spinSolarRays(75);
+              spinSolarRays(45);
               if (pageId === 'home') {
                 navigateToPage(item.page, { spin: false });
               } else if (item.section) {
@@ -6648,7 +6648,7 @@
 
           toggleTopDropdown(true);
           if (shouldSpin) {
-            spinSolarRays(75);
+            spinSolarRays(45);
           }
 
           currentPage = target;
