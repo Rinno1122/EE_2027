@@ -7038,8 +7038,10 @@
       const foldText = (s) =>
         String(s || '').toLowerCase().replace(/đ/g, 'd').normalize('NFKD').replace(/[̀-ͯ]/g, '');
       const wordsOf = (s) => foldText(s).split(/[^\p{L}\p{N}/]+/u).filter(Boolean);
-      function hasGenuineMatch(meta, term) {
-        const text = [meta.titleEn, meta.titleHr, meta.authors, meta.keywordsEn, meta.keywordsHr, meta.edition].join(' ');
+      function hasGenuineMatch(result, term) {
+        const meta = result.meta || {};
+        // result.content is all indexed text (titles, authors, keywords and, for EuroSun, the abstract).
+        const text = [result.content, meta.titleEn, meta.titleHr, meta.authors, meta.keywordsEn, meta.keywordsHr].join(' ');
         const words = wordsOf(text).concat(wordsOf(text.replace(/đ/g, 'dj').replace(/Đ/g, 'Dj')));
         return wordsOf(term).every((t) => {
           const need = Math.max(Math.min(3, t.length), t.length - 3); // allows stemming: "pumps" ~ "pump"
@@ -7131,7 +7133,7 @@
           if (term && results.length) {
             const top = await results[0].data();
             if (id !== runId) return;
-            if (!hasGenuineMatch(top.meta || {}, term)) results = [];
+            if (!hasGenuineMatch(top, term)) results = [];
           }
           current = { results, data: [], shown: 0, query: term || '' };
           if (!results.length) {

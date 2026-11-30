@@ -8,7 +8,9 @@ It works in both the English and the Croatian version of the page.
 
 - `search/articles.json`: the catalogue, one record per paper. Each record has the titles, authors,
   keywords and the PDF link. The records were extracted from the contents pages and first pages
-  of the PDFs in `proceedings/`.
+  of the PDFs in `proceedings/`. EuroSun 2012 records also have an `abstract` (most EuroSun papers
+  have no keywords). The abstract is searchable but not shown, and it ranks below title, author
+  and keyword matches.
 - `proceedings/articles/`: one PDF per EE paper, cut out of the full volumes. Search results link here,
   because the Adobe Acrobat browser extension and most phone browsers ignore `#page=` links into a
   full volume. Records of these papers also keep `volumeUrl` (full volume at the right page) and

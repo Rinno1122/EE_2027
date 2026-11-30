@@ -1,14 +1,15 @@
 // Builds the Pagefind search index for the "Previous Conferences" article search.
 //
-// Source data: search/articles.json (one record per paper: titles, authors, keywords, PDF link).
+// Source data: search/articles.json (one record per paper: titles, authors, keywords, abstract, PDF link).
 // Output:      pagefind/  (static index served by GitHub Pages, loaded by index.html)
 //
 // Usage:  npm install   (once)
 //         npm run build:search
 //
-// The site is a single bilingual page, so articles are indexed as custom records
-// instead of crawled HTML pages. Each record holds both the English and Croatian
-// title so the same index answers queries typed in either language.
+// The site is a single bilingual page, so each article is indexed as a small generated HTML
+// document instead of a crawled page. Each document holds both the English and Croatian title,
+// so the same index answers queries typed in either language. Weights rank matches in the
+// title and author names above keywords, and keywords above the abstract.
 
 import { readFile, rm } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
@@ -29,6 +30,13 @@ const fold = (s, d) =>
 
 const withFolded = (s) => [...new Set([s, fold(s, 'dj'), fold(s, 'd')])].join(' ');
 
+const esc = (s) =>
+  String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+
+const weighted = (weight, text) => (text ? `<p data-pagefind-weight="${weight}">${esc(withFolded(text))}</p>` : '');
+
+const metaTag = (key, value) => `<span data-pagefind-meta="${key}[data-value]" data-value="${esc(value)}"></span>`;
+
 const { articles } = JSON.parse(await readFile(path.join(root, 'search', 'articles.json'), 'utf8'));
 
 const { index, errors } = await pagefind.createIndex({
@@ -39,39 +47,35 @@ const { index, errors } = await pagefind.createIndex({
 if (errors.length) throw new Error(errors.join('\n'));
 
 for (const a of articles) {
-  const keywords = [...a.keywordsEn, ...a.keywordsHr];
-  const content = [
-    withFolded(a.titleEn),
-    a.titleHr && withFolded(a.titleHr),
-    withFolded(a.authors.join(', ')),
-    keywords.length && withFolded(keywords.join(', ')),
-    a.edition,
-  ]
-    .filter(Boolean)
-    .join('. ');
+  const meta = {
+    title: a.titleEn || a.titleHr,
+    titleEn: a.titleEn,
+    titleHr: a.titleHr,
+    authors: a.authors.join(', '),
+    keywordsEn: a.keywordsEn.join(', '),
+    keywordsHr: a.keywordsHr.join(', '),
+    edition: a.edition,
+    volumeEn: a.volumeEn,
+    volumeHr: a.volumeHr,
+    page: a.page ? String(a.page) : '',
+    pdf: a.url,
+    volumePdf: a.volumeUrl || '',
+  };
+  const html = `<html lang="en"><body>
+    ${weighted(10, a.titleEn)}
+    ${weighted(10, a.titleHr)}
+    ${weighted(8, a.authors.join(', '))}
+    ${weighted(5, [...a.keywordsEn, ...a.keywordsHr].join(', '))}
+    ${weighted(1, a.abstract)}
+    <p data-pagefind-weight="1">${esc(a.edition)}</p>
+    ${Object.entries(meta).map(([k, v]) => metaTag(k, v)).join('')}
+    <span data-pagefind-filter="edition[data-value]" data-value="${esc(a.edition)}"></span>
+    <span data-pagefind-sort="year[data-value]" data-value="${a.year}"></span>
+  </body></html>`;
 
-  const { errors: recErrors } = await index.addCustomRecord({
-    url: `/${a.id}`,
-    content,
-    language: 'en',
-    meta: {
-      title: a.titleEn || a.titleHr,
-      titleEn: a.titleEn,
-      titleHr: a.titleHr,
-      authors: a.authors.join(', '),
-      keywordsEn: a.keywordsEn.join(', '),
-      keywordsHr: a.keywordsHr.join(', '),
-      edition: a.edition,
-      volumeEn: a.volumeEn,
-      volumeHr: a.volumeHr,
-      page: a.page ? String(a.page) : '',
-      pdf: a.url,
-      volumePdf: a.volumeUrl || '',
-    },
-    filters: { edition: [a.edition] },
-    sort: { year: String(a.year) },
-  });
+  const { errors: recErrors, file } = await index.addHTMLFile({ url: `/${a.id}`, content: html });
   if (recErrors.length) throw new Error(`${a.id}: ${recErrors.join('\n')}`);
+  if (file.meta.pdf !== a.url) throw new Error(`${a.id}: metadata was not captured`);
 }
 
 await rm(outputPath, { recursive: true, force: true });
