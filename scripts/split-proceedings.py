@@ -45,6 +45,7 @@ def main():
             'subject': f"{a['volumeEn']}, pp. {a['page']}-{a['page'] + last - first}",
             'keywords': ', '.join(a['keywordsEn'] + a['keywordsHr']),
         })
+        doc.subset_fonts()  # keep only the glyphs this paper uses (each file carries its own fonts)
         doc.save(target, garbage=4, deflate=True, clean=True)
         doc.close()
         written += 1

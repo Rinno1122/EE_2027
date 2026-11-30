@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-30",
- "count": 421,
+ "count": 509,
  "articles": [
   {
    "id": "ee2016-001",
@@ -6258,6 +6258,2548 @@
    "volumePages": [
     247,
     254
+   ]
+  },
+  {
+   "id": "ee2008v1-001",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Transforming Europe to a competitive Low carbon society – why not?",
+   "titleHr": "Pretvorba Europe u uspješnu sredinu niske emisije ugljikovih spojeva",
+   "authors": [
+    "Peter Novak"
+   ],
+   "keywordsEn": [
+    "solar energy",
+    "electric energy",
+    "high voltage direct current",
+    "electricity storage",
+    "solar power plant",
+    "solar power conversion technologies",
+    "Europe",
+    "low carbon society"
+   ],
+   "keywordsHr": [],
+   "page": 1,
+   "url": "proceedings/articles/ee2008v1-001.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=26",
+   "volumePages": [
+    26,
+    37
+   ]
+  },
+  {
+   "id": "ee2008v1-002",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Innovation and sustainable development",
+   "titleHr": "Inovacija i održivi razvoj",
+   "authors": [
+    "Branko Bošnjaković"
+   ],
+   "keywordsEn": [
+    "globalisation",
+    "sustainable development",
+    "innovation",
+    "climate change",
+    "energy",
+    "technology",
+    "geopolitics",
+    "UN",
+    "EU"
+   ],
+   "keywordsHr": [],
+   "page": 13,
+   "url": "proceedings/articles/ee2008v1-002.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=38",
+   "volumePages": [
+    38,
+    59
+   ]
+  },
+  {
+   "id": "ee2008v1-003",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Green house gas decerease by the waste management plan implementation in Croatia",
+   "titleHr": "Smanjenje emisije stakleničkih plinova implementacijom plana gospodarenja otpadom u RH",
+   "authors": [
+    "Aleksandra Anić Vučinić",
+    "A. Hublin",
+    "N. Ružinski"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "gospodarenje otpadom",
+    "bioreaktorsko odlagalište",
+    "emisija",
+    "staklenički plinovi"
+   ],
+   "page": 35,
+   "url": "proceedings/articles/ee2008v1-003.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=60",
+   "volumePages": [
+    60,
+    67
+   ]
+  },
+  {
+   "id": "ee2008v1-004",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Possibilities of emission reduction in petrol industry",
+   "titleHr": "Mogućnosti smanjenja emisija u naftnoj industriji",
+   "authors": [
+    "Lidia Hrnčević",
+    "D. Karasalihović Sedlar",
+    "I. Dekanić"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "klimatske promjene",
+    "staklenički plinovi",
+    "Kyoto protokol",
+    "naftna industrija",
+    "emisije stakleničkih plinova"
+   ],
+   "page": 43,
+   "url": "proceedings/articles/ee2008v1-004.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=68",
+   "volumePages": [
+    68,
+    76
+   ]
+  },
+  {
+   "id": "ee2008v1-005",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Status and development of renewable energy sources and energy efficiency policy in the Republic of Croatia",
+   "titleHr": "Status i razvoj politike obnovljivih izvora energije i energetske učinkovitosti u Republici Hrvatskoj",
+   "authors": [
+    "Igor Raguzin",
+    "B. Horaček"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "obnovljivi izvori energije",
+    "energetska učinkovitost",
+    "pristupni pregovori",
+    "provedbeni propisi",
+    "sustav poticaja"
+   ],
+   "page": 53,
+   "url": "proceedings/articles/ee2008v1-005.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=78",
+   "volumePages": [
+    78,
+    89
+   ]
+  },
+  {
+   "id": "ee2008v1-006",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "New EU directive for renewable energy source",
+   "titleHr": "Obnovljeni obnovljivi - nova direktiva EU za OIE",
+   "authors": [
+    "Krešimir Štih"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "energija",
+    "obnovljivi izvori",
+    "biogorivo",
+    "štetni plinovi",
+    "direktiva"
+   ],
+   "page": 65,
+   "url": "proceedings/articles/ee2008v1-006.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=90",
+   "volumePages": [
+    90,
+    103
+   ]
+  },
+  {
+   "id": "ee2008v1-007",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Putting carbon dioxide back into the subsurface - possibilities in Croatia",
+   "titleHr": "Vraćanje ugljikova dioksida u podzemlje – mogućnosti u Hrvatskoj",
+   "authors": [
+    "Bruno Saftić",
+    "I. Kolenković",
+    "D. Vulin"
+   ],
+   "keywordsEn": [
+    "carbon capture and storage (CCS)",
+    "geological storage capacity",
+    "depleted hydrocarbon fields",
+    "deep saline aquifers",
+    "Pannonian basin",
+    "Adriatic off-shore",
+    "Croatia"
+   ],
+   "keywordsHr": [],
+   "page": 79,
+   "url": "proceedings/articles/ee2008v1-007.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=104",
+   "volumePages": [
+    104,
+    113
+   ]
+  },
+  {
+   "id": "ee2008v1-008",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "A tool for the assessment of carbon dioxide injection into the ground",
+   "titleHr": "Alat za moguće utiskivanje ugljikovog dioksida u tlo",
+   "authors": [
+    "Domagoj Vulin",
+    "I. Jüttner-Preradović",
+    "D. Rajković"
+   ],
+   "keywordsEn": [
+    "Carbon dioxide capture and storage",
+    "CO2 injection",
+    "Kyoto Protocol"
+   ],
+   "keywordsHr": [],
+   "page": 89,
+   "url": "proceedings/articles/ee2008v1-008.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=114",
+   "volumePages": [
+    114,
+    124
+   ]
+  },
+  {
+   "id": "ee2008v1-009",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "CO2 reduction potential in Croatian dairy farming sector",
+   "titleHr": "Potencijalna redukcija CO2 na mliječnim farmama u Hrvatskoj",
+   "authors": [
+    "Tomislav Pukšec",
+    "G. Krajačić",
+    "N. Duić"
+   ],
+   "keywordsEn": [
+    "Energy efficiency",
+    "CO2 reduction",
+    "milk precooling",
+    "renewable energy sources",
+    "biogas"
+   ],
+   "keywordsHr": [],
+   "page": 101,
+   "url": "proceedings/articles/ee2008v1-009.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=126",
+   "volumePages": [
+    126,
+    134
+   ]
+  },
+  {
+   "id": "ee2008v1-010",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Colaboration among enterprises and scientists as a contribution to reducing greenhouse emissions - \"REGENER\" project",
+   "titleHr": "Doprinos smanjenju emisije stakleničkih plinova suradnjom poduzetnika i znanstvenika – projekt \"REGENER\"",
+   "authors": [
+    "Kristian Lenić",
+    "A. Trp",
+    "B. Franković",
+    "H. Schnitzer"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "smanjenje emisije stakleničkih plinova",
+    "obnovljivi izvori energije"
+   ],
+   "page": 111,
+   "url": "proceedings/articles/ee2008v1-010.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=136",
+   "volumePages": [
+    136,
+    139
+   ]
+  },
+  {
+   "id": "ee2008v1-011",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Hydro power, reservoirs and environment with climate change issues in Bosnia and Herzegovina",
+   "titleHr": "Hidroenergija, akumulacije, okoliš i problemi klimatskih promjena u Bosni i Hercegovini",
+   "authors": [
+    "Tarik Kupusović",
+    "B. Vučijak",
+    "N. Lukovac",
+    "S. Fejzibegović"
+   ],
+   "keywordsEn": [
+    "Hydro power",
+    "Energy",
+    "Environment",
+    "Climate change",
+    "Bosnia and Herzegovina"
+   ],
+   "keywordsHr": [],
+   "page": 115,
+   "url": "proceedings/articles/ee2008v1-011.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=140",
+   "volumePages": [
+    140,
+    149
+   ]
+  },
+  {
+   "id": "ee2008v1-012",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Energy conversion in hybrid powertrains",
+   "titleHr": "Energetska pretvorba u hibridnim pogonskim postrojenjima",
+   "authors": [
+    "Tomaž Katrašnik"
+   ],
+   "keywordsEn": [
+    "Hybrid powertrain",
+    "Energy conversion efficiency",
+    "Simulation",
+    "Transient cycle"
+   ],
+   "keywordsHr": [],
+   "page": 127,
+   "url": "proceedings/articles/ee2008v1-012.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=152",
+   "volumePages": [
+    152,
+    163
+   ]
+  },
+  {
+   "id": "ee2008v1-013",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Influence of the thermophisical fuel properties on pollutant emissions from the diesel engine",
+   "titleHr": "Utjecaj termofizičkih osobina goriva na emisiju štetnih sastojaka iz dizelskog motora",
+   "authors": [
+    "Tomislav Senčić",
+    "V. Medica",
+    "O. Bukovac"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "svojstva goriva",
+    "emisija polutanata",
+    "dizelski motor",
+    "numerička simulacija"
+   ],
+   "page": 139,
+   "url": "proceedings/articles/ee2008v1-013.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=164",
+   "volumePages": [
+    164,
+    177
+   ]
+  },
+  {
+   "id": "ee2008v1-014",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Development of marine engines to fulfil IMO emission regulations",
+   "titleHr": "Razvoj brodskih motora za zadovoljiti IMO propise o ispušnim emisijama",
+   "authors": [
+    "Gojmir Radica",
+    "V. Medica",
+    "N. Račić"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "brodski motori",
+    "IMO propisi",
+    "emisije ispušnih plinova"
+   ],
+   "page": 153,
+   "url": "proceedings/articles/ee2008v1-014.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=178",
+   "volumePages": [
+    178,
+    189
+   ]
+  },
+  {
+   "id": "ee2008v1-015",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Upcoming peak-oil and challenges for urban transport",
+   "titleHr": "Nadolazeći vrh proizvodnje nafte i izazovi za gradski prijevoz",
+   "authors": [
+    "Živko Ilijevski",
+    "D. Mück",
+    "G. Lukić"
+   ],
+   "keywordsEn": [
+    "energy",
+    "energy scenario",
+    "urban transport",
+    "urban transport scenario"
+   ],
+   "keywordsHr": [],
+   "page": 165,
+   "url": "proceedings/articles/ee2008v1-015.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=190",
+   "volumePages": [
+    190,
+    201
+   ]
+  },
+  {
+   "id": "ee2008v1-016",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Sustainable transport 21",
+   "titleHr": "Održivi promet 21",
+   "authors": [
+    "Vladimir Potočnik",
+    "V. Lay"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "održivi promet"
+   ],
+   "page": 177,
+   "url": "proceedings/articles/ee2008v1-016.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=202",
+   "volumePages": [
+    202,
+    211
+   ]
+  },
+  {
+   "id": "ee2008v1-017",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Pollutant emission from internal combustion engines – overview of trends and emission-control technologies",
+   "titleHr": "Emisije štetnih tvari iz msui – tendencije smanjivanja i tehnike pročišćivanja ispušnih plinova",
+   "authors": [
+    "Rudolf Tomić",
+    "G. Šagi",
+    "P. Ilinčić"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "cestovno motorno vozilo",
+    "emisije štetnih tvari"
+   ],
+   "page": 187,
+   "url": "proceedings/articles/ee2008v1-017.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=212",
+   "volumePages": [
+    212,
+    222
+   ]
+  },
+  {
+   "id": "ee2008v1-018",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "State of development on the hydraulic hybrid technology",
+   "titleHr": "Stanje u razvitku hidrauličke hibridne tehnologije",
+   "authors": [
+    "Dubravka Siminiati"
+   ],
+   "keywordsEn": [
+    "hybrid vehicle",
+    "hydraulic hybrid technology",
+    "fuel economy",
+    "emission"
+   ],
+   "keywordsHr": [],
+   "page": 199,
+   "url": "proceedings/articles/ee2008v1-018.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=224",
+   "volumePages": [
+    224,
+    231
+   ]
+  },
+  {
+   "id": "ee2008v1-019",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "An advanced city minibus concept and urban transportation system as a contribution to fuel economy and sustainable mobility",
+   "titleHr": "Koncept naprednog gradskog minibusa i sustava gradskog prijevoza kao doprinos smanjenju potrošnje goriva i održive pokretljivosti",
+   "authors": [
+    "Živko Ilijevski",
+    "D. Mück",
+    "G. Lukić"
+   ],
+   "keywordsEn": [
+    "urban transport",
+    "advanced minibus",
+    "city minibus",
+    "ACMbus",
+    "transport system",
+    "fuel economy"
+   ],
+   "keywordsHr": [],
+   "page": 207,
+   "url": "proceedings/articles/ee2008v1-019.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=232",
+   "volumePages": [
+    232,
+    241
+   ]
+  },
+  {
+   "id": "ee2008v1-020",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Effects of unconventional material usage in road construction on environmental and energy savings",
+   "titleHr": "Ekološki i energetski učinci primjene nekonvencionalnih materijala u cestogradnji",
+   "authors": [
+    "Sanja Dimter",
+    "I. Barišić"
+   ],
+   "keywordsEn": [
+    "energy savings",
+    "road construction",
+    "unconventional materials"
+   ],
+   "keywordsHr": [],
+   "page": 217,
+   "url": "proceedings/articles/ee2008v1-020.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=242",
+   "volumePages": [
+    242,
+    246
+   ]
+  },
+  {
+   "id": "ee2008v1-021",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Croatia needs alternative fuels",
+   "titleHr": "Hrvatskoj trebaju alternativna goriva",
+   "authors": [
+    "Ante Krstulović",
+    "F. Barbir"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "alternativna goriva",
+    "biodizel",
+    "vodik"
+   ],
+   "page": 225,
+   "url": "proceedings/articles/ee2008v1-021.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=250",
+   "volumePages": [
+    250,
+    256
+   ]
+  },
+  {
+   "id": "ee2008v1-022",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Biodiesel in Croatia - illusions and reality",
+   "titleHr": "Biodizel u Hrvatskoj – iluzije i stvarnost",
+   "authors": [
+    "Tomislav Virkes",
+    "I. Mahalec",
+    "Z. Stanić"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "vrhunac svjetske proizvodnje nafte",
+    "biogoriva",
+    "biodizel"
+   ],
+   "page": 233,
+   "url": "proceedings/articles/ee2008v1-022.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=258",
+   "volumePages": [
+    258,
+    268
+   ]
+  },
+  {
+   "id": "ee2008v1-023",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Impact on biogas substrate seasonality for selection of a location",
+   "titleHr": "Utjecaj sezonalnosti supstrata za proizvodnju bioplina na odabir lokacije",
+   "authors": [
+    "Biljana Kulišić",
+    "V. Par"
+   ],
+   "keywordsEn": [
+    "biogas. Potential",
+    "NUTS",
+    "Croatia"
+   ],
+   "keywordsHr": [],
+   "page": 245,
+   "url": "proceedings/articles/ee2008v1-023.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=270",
+   "volumePages": [
+    270,
+    280
+   ]
+  },
+  {
+   "id": "ee2008v1-024",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Economic feasibility analysis of alternative propulsion systems and fuels in individual transport",
+   "titleHr": "Ekonomska analiza izvedivosti alternativnih pogonskih sustava i goriva u individualnom transportu",
+   "authors": [
+    "Amela Ajanovic",
+    "M. Kloess",
+    "R. Haas"
+   ],
+   "keywordsEn": [
+    "individual transport",
+    "alternative fuels",
+    "transport policy",
+    "scenarios"
+   ],
+   "keywordsHr": [],
+   "page": 257,
+   "url": "proceedings/articles/ee2008v1-024.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=282",
+   "volumePages": [
+    282,
+    292
+   ]
+  },
+  {
+   "id": "ee2008v1-025",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Chances for the BTL - fuel production commencement in Croatia",
+   "titleHr": "Šanse za pokretanje procesa proizvodnje BTL - biogoriva u RH",
+   "authors": [
+    "D. Kraljević",
+    "L. Šumanovac",
+    "D. Spajić"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "BTL",
+    "gorivo",
+    "biomasa",
+    "obnovljivi energetski izvori"
+   ],
+   "page": 269,
+   "url": "proceedings/articles/ee2008v1-025.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=294",
+   "volumePages": [
+    294,
+    299
+   ]
+  },
+  {
+   "id": "ee2008v1-026",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Environmental aspects of biofuel production",
+   "titleHr": "Utjecaj proizvodnje biogoriva na okoliš",
+   "authors": [
+    "S. Eršte",
+    "M. Kramberger",
+    "S. Medved"
+   ],
+   "keywordsEn": [
+    "bioethanol",
+    "biodiesel",
+    "environment impact",
+    "ecological footprints",
+    "life cycle assessment"
+   ],
+   "keywordsHr": [],
+   "page": 275,
+   "url": "proceedings/articles/ee2008v1-026.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=300",
+   "volumePages": [
+    300,
+    310
+   ]
+  },
+  {
+   "id": "ee2008v1-027",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Biodiesel as a fuel for industrial and power plant gas turbines",
+   "titleHr": "Biodiezel kao gorivo za industrijske plinske turbine i elektrane",
+   "authors": [
+    "Loreta Pomenić"
+   ],
+   "keywordsEn": [
+    "biodiesel",
+    "power plant",
+    "gas turbine"
+   ],
+   "keywordsHr": [],
+   "page": 287,
+   "url": "proceedings/articles/ee2008v1-027.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=312",
+   "volumePages": [
+    312,
+    321
+   ]
+  },
+  {
+   "id": "ee2008v1-028",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Croatian market of olive residues for energy-challenge and opportunity",
+   "titleHr": "Tržište ostataka prerađenih maslina u funkciji obnovljivih izvora energije - izazov i prilika za Hrvatsku",
+   "authors": [
+    "Danijela Poljuha",
+    "K. Brščić",
+    "K. Brkić Bubola",
+    "M. Krapac",
+    "R. Velenik",
+    "M. Cossetto",
+    "M. Oplanić"
+   ],
+   "keywordsEn": [
+    "olive mill residues",
+    "energy",
+    "Istria",
+    "best practice"
+   ],
+   "keywordsHr": [],
+   "page": 297,
+   "url": "proceedings/articles/ee2008v1-028.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=322",
+   "volumePages": [
+    322,
+    328
+   ]
+  },
+  {
+   "id": "ee2008v1-029",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Energy and gas till 2030",
+   "titleHr": "Energetika i plin do 2030.godine",
+   "authors": [
+    "Miljenko Šunić"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "distribuirani uređaji energetske pretvorbe",
+    "električna",
+    "toplinska i rashladna energija",
+    "efikasan obrazac korištenje",
+    "kogeneracija",
+    "mikrokogeneracija"
+   ],
+   "page": 307,
+   "url": "proceedings/articles/ee2008v1-029.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=332",
+   "volumePages": [
+    332,
+    354
+   ]
+  },
+  {
+   "id": "ee2008v1-030",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Renewables and nuclear energy in the EU energy strategy",
+   "titleHr": "Obnovljiva i nuklearna energija u energetskoj strategiji Europske zajednice",
+   "authors": [
+    "Vladimir Knapp"
+   ],
+   "keywordsEn": [
+    "EU energy strategy",
+    "nuclear",
+    "wind",
+    "renewables"
+   ],
+   "keywordsHr": [],
+   "page": 333,
+   "url": "proceedings/articles/ee2008v1-030.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=358",
+   "volumePages": [
+    358,
+    368
+   ]
+  },
+  {
+   "id": "ee2008v1-031",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Nuclear power plant as a potential option for sustainable development of electrical power generation in Croatia",
+   "titleHr": "Nuklearna elektrana kao potencijalna opcija u održivom razvoju proizvodnje električne energije u Hrvatskoj",
+   "authors": [
+    "Danilo Feretić",
+    "N. Čavlina"
+   ],
+   "keywordsEn": [
+    "nuclear power plant",
+    "sustainable development"
+   ],
+   "keywordsHr": [],
+   "page": 345,
+   "url": "proceedings/articles/ee2008v1-031.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=370",
+   "volumePages": [
+    370,
+    379
+   ]
+  },
+  {
+   "id": "ee2008v1-032",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Availability of nuclear fuel for long-term expansion of nuclear power",
+   "titleHr": "Raspoloživost nuklearnog goriva za potrebe dugoročnog razvoja nuklearne energetike",
+   "authors": [
+    "Dubravko Pevec",
+    "V. Knapp",
+    "M. Matijević"
+   ],
+   "keywordsEn": [
+    "nuclear fuel",
+    "Uranium",
+    "Thorium",
+    "nuclear power",
+    "breeder reactors"
+   ],
+   "keywordsHr": [],
+   "page": 355,
+   "url": "proceedings/articles/ee2008v1-032.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=380",
+   "volumePages": [
+    380,
+    390
+   ]
+  },
+  {
+   "id": "ee2008v1-033",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Prospects and impediments for heading towards an integrated European electricity market",
+   "titleHr": "Mogućnosti i zapreke u kretanju prema integriranom europskom tržištu električnom energijom",
+   "authors": [
+    "Reinhard Haas",
+    "C. Redl",
+    "J. Knapek",
+    "H. Auer",
+    "T. Faber"
+   ],
+   "keywordsEn": [
+    "Liberalisation",
+    "electricity market",
+    "price formation",
+    "market integration"
+   ],
+   "keywordsHr": [],
+   "page": 367,
+   "url": "proceedings/articles/ee2008v1-033.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=392",
+   "volumePages": [
+    392,
+    402
+   ]
+  },
+  {
+   "id": "ee2008v1-034",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Solar air conditioning of buildings",
+   "titleHr": "Solarno hlađenje zgrada",
+   "authors": [
+    "Ciril Arkar",
+    "U. Leskovšek",
+    "S. Medved"
+   ],
+   "keywordsEn": [
+    "building air conditioning",
+    "solar cooling",
+    "free cooling",
+    "education tool"
+   ],
+   "keywordsHr": [],
+   "page": 381,
+   "url": "proceedings/articles/ee2008v1-034.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=406",
+   "volumePages": [
+    406,
+    415
+   ]
+  },
+  {
+   "id": "ee2008v1-035",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Control system for integral regulation of internal building conditions",
+   "titleHr": "Sustav kontrole za potpuno reguliranje unutarnjih uvjeta građevine",
+   "authors": [
+    "Mitja Košir",
+    "Ž. Kristl",
+    "A. Krainer"
+   ],
+   "keywordsEn": [
+    "Internal environment",
+    "automated control",
+    "regulation system",
+    "fuzzy logic controllers",
+    "environmental control"
+   ],
+   "keywordsHr": [],
+   "page": 391,
+   "url": "proceedings/articles/ee2008v1-035.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=416",
+   "volumePages": [
+    416,
+    425
+   ]
+  },
+  {
+   "id": "ee2008v1-036",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "The application of infrared thermography to determine energy losses in building construction",
+   "titleHr": "Primjena infracrvene termografije u određivanju energetskih gubitaka u zgradarstvu",
+   "authors": [
+    "Vladimir Pašagić",
+    "A. Šikanić",
+    "J. Talajić"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "infracrvena termografija",
+    "gubici topline",
+    "energetski audit"
+   ],
+   "page": 401,
+   "url": "proceedings/articles/ee2008v1-036.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=426",
+   "volumePages": [
+    426,
+    432
+   ]
+  },
+  {
+   "id": "ee2008v1-037",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "E-dom as a sustainable building",
+   "titleHr": "E-dom kao primjer održive gradnje",
+   "authors": [
+    "Zvonimir Glasnović",
+    "M. Sesartić",
+    "W. Schmidt"
+   ],
+   "keywordsEn": [
+    "environment protection",
+    "building",
+    "energy efficiency",
+    "renewable energy sources",
+    "natural materials",
+    "healthy living"
+   ],
+   "keywordsHr": [],
+   "page": 409,
+   "url": "proceedings/articles/ee2008v1-037.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=434",
+   "volumePages": [
+    434,
+    443
+   ]
+  },
+  {
+   "id": "ee2008v1-038",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "New approach to energy efficient building technologies in Croatia",
+   "titleHr": "Novi pristup tehnologijama energetski učinkovitih zgrada u Hrvatskoj",
+   "authors": [
+    "Mladen Sesartić",
+    "V. Filipan",
+    "Z. Glasnović"
+   ],
+   "keywordsEn": [
+    "energy efficiency",
+    "renewable energy sources",
+    "Minergie standard",
+    "heating",
+    "cooling",
+    "electricity",
+    "building automation"
+   ],
+   "keywordsHr": [],
+   "page": 419,
+   "url": "proceedings/articles/ee2008v1-038.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=444",
+   "volumePages": [
+    444,
+    453
+   ]
+  },
+  {
+   "id": "ee2008v1-039",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Sustainable urban planning and energy",
+   "titleHr": "Održivo planiranje urbanih područja i energija",
+   "authors": [
+    "Tihomir Jukić",
+    "I. Jerković"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "energija",
+    "planiranje prostora",
+    "održiv razvoj",
+    "urbana područja"
+   ],
+   "page": 429,
+   "url": "proceedings/articles/ee2008v1-039.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=454",
+   "volumePages": [
+    454,
+    468
+   ]
+  },
+  {
+   "id": "ee2008v1-040",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Energy retrofitting of public buildings - the case of integral retrofitting on kindergarten in Gornja Radgona",
+   "titleHr": "Energetska obnova javnih objekata u odgojno-obrazovnoj funkciji primjer planiranja cjelovite energetske obnove vrtića u Gornjoj Radgoni",
+   "authors": [
+    "Miha Praznik",
+    "S. Kovič"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "Javne zgrade",
+    "Integralna obnova",
+    "Faktor 10",
+    "Pasivna kuća",
+    "Optimizacija"
+   ],
+   "page": 445,
+   "url": "proceedings/articles/ee2008v1-040.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=470",
+   "volumePages": [
+    470,
+    481
+   ]
+  },
+  {
+   "id": "ee2008v1-041",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Cooling load reduction with application of automated shading control",
+   "titleHr": "Smanjenje rashladnog opterećenja primjenom automatske kontrole zasjenjivanja",
+   "authors": [
+    "Mitja Košir",
+    "A. Krainer",
+    "Ž. Kristl"
+   ],
+   "keywordsEn": [
+    "shading",
+    "automated control",
+    "regulation system",
+    "reduction of cooling loads"
+   ],
+   "keywordsHr": [],
+   "page": 457,
+   "url": "proceedings/articles/ee2008v1-041.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=482",
+   "volumePages": [
+    482,
+    491
+   ]
+  },
+  {
+   "id": "ee2008v1-042",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Passive house planning",
+   "titleHr": "Planiranje pasivne stambene novogradnje",
+   "authors": [
+    "Silvija Kovič",
+    "M. Praznik"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "pasivna kuća",
+    "planiranje i izvođenje",
+    "elementi optimiranja",
+    "subvencioniranje"
+   ],
+   "page": 467,
+   "url": "proceedings/articles/ee2008v1-042.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=492",
+   "volumePages": [
+    492,
+    503
+   ]
+  },
+  {
+   "id": "ee2008v1-043",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Straw as a building material",
+   "titleHr": "Slama kao građevinski materijal",
+   "authors": [
+    "Zvonimir Glasnović",
+    "J. Horvat",
+    "D. Omahić"
+   ],
+   "keywordsEn": [
+    "building",
+    "energy efficiency",
+    "natural building",
+    "civil construction",
+    "strawbale",
+    "wood",
+    "clay"
+   ],
+   "keywordsHr": [],
+   "page": 479,
+   "url": "proceedings/articles/ee2008v1-043.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=504",
+   "volumePages": [
+    504,
+    513
+   ]
+  },
+  {
+   "id": "ee2008v1-044",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "Numerical analysis of thermal comfort parameters in an office - zonal and CFD model comparison",
+   "titleHr": "Numerička analiza parametara toplinske ugodnosti u uredskom prostoru – usporedba zonalnoga i CFD modela",
+   "authors": [
+    "Igor Wolf",
+    "I. Viličić",
+    "B. Franković",
+    "P. J. Vialle",
+    "M. Altazin"
+   ],
+   "keywordsEn": [
+    "air-conditioning",
+    "air distribution",
+    "thermal comfort",
+    "zonal model",
+    "CFD"
+   ],
+   "keywordsHr": [],
+   "page": 489,
+   "url": "proceedings/articles/ee2008v1-044.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=514",
+   "volumePages": [
+    514,
+    525
+   ]
+  },
+  {
+   "id": "ee2008v1-045",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. I",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. I",
+   "titleEn": "The implementation of land-parceling in the example of detailed spatial plans (1973-2003)",
+   "titleHr": "Provedba parcelacije zemljišta na primjeru detalnjih planova uredenja (1973.- 2003.)",
+   "authors": [
+    "Amorino Poropat",
+    "Z. Šergo",
+    "P. Ružić"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "parcelacija",
+    "građevna čestica"
+   ],
+   "page": 501,
+   "url": "proceedings/articles/ee2008v1-045.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol1.pdf#page=526",
+   "volumePages": [
+    526,
+    539
+   ]
+  },
+  {
+   "id": "ee2008v2-001",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Profitability evaluation of renewable electricity projects",
+   "titleHr": "Procjena projekata obnovljivih izvora energije s ekonomskog gledišta",
+   "authors": [
+    "Diana Ognjan",
+    "Z. Stanić",
+    "Ž. Tomšić"
+   ],
+   "keywordsEn": [
+    "renewables",
+    "wind",
+    "biomass",
+    "small hydro",
+    "geothermal",
+    "profitability",
+    "feed-in tariff"
+   ],
+   "keywordsHr": [],
+   "page": 1,
+   "url": "proceedings/articles/ee2008v2-001.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=20",
+   "volumePages": [
+    20,
+    30
+   ]
+  },
+  {
+   "id": "ee2008v2-002",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Trading guarantee-of-origin certificates: blessing or pitfall for promoting electricity from renewable energy sources?",
+   "titleHr": "Trgovački certifikat „garancija porijekla“: sreća ili klopka za promoviranje električne energije iz obnovljivih izvora energije?",
+   "authors": [
+    "Reinhard Haas",
+    "G. Resch",
+    "M. Ragwitz",
+    "A. Held",
+    "T. Faber",
+    "C. Panzer"
+   ],
+   "keywordsEn": [
+    "renewable energy sources",
+    "guarantees-of-origin",
+    "tradable certificates",
+    "feed-in tariffs",
+    "electricity"
+   ],
+   "keywordsHr": [],
+   "page": 13,
+   "url": "proceedings/articles/ee2008v2-002.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=32",
+   "volumePages": [
+    32,
+    47
+   ]
+  },
+  {
+   "id": "ee2008v2-003",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Favourable conditions for connection of renewable energy sources to energy networks",
+   "titleHr": "Poticajni uvjeti za priključenje postrojenja koja koriste obnovljive izvore energije na energetske mreže",
+   "authors": [
+    "Mićo Klepo",
+    "M. Kostelac",
+    "A. Ćurković"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "naknada i uvjeti priključenja na energetsku mrežu",
+    "obnovljivi izvor energije",
+    "poticajni uvjeti za korištenje obnovljivih izvora energije"
+   ],
+   "page": 29,
+   "url": "proceedings/articles/ee2008v2-003.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=48",
+   "volumePages": [
+    48,
+    59
+   ]
+  },
+  {
+   "id": "ee2008v2-004",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Producing Electricity from renewable Energy Sources",
+   "titleHr": "Proizvodnja električne energije iz obnovljivih izvora energije",
+   "authors": [
+    "Brane Hlebčar"
+   ],
+   "keywordsEn": [
+    "renewable energy sources",
+    "wind power",
+    "biomass power",
+    "solar power plants",
+    "geothermal power plants"
+   ],
+   "keywordsHr": [],
+   "page": 41,
+   "url": "proceedings/articles/ee2008v2-004.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=60",
+   "volumePages": [
+    60,
+    67
+   ]
+  },
+  {
+   "id": "ee2008v2-005",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Simplifed model for evaluation of the potential for electric power production by solar chimney power plant",
+   "titleHr": "Pojednostavljeni model za procijenu potencijala proizvedene električne energije putem solarne dimnjačne elektrane",
+   "authors": [
+    "S. Nižetić",
+    "B. Klarin",
+    "M. Perić"
+   ],
+   "keywordsEn": [
+    "solar chimney",
+    "electric power output",
+    "simulation",
+    "modeling"
+   ],
+   "keywordsHr": [],
+   "page": 49,
+   "url": "proceedings/articles/ee2008v2-005.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=68",
+   "volumePages": [
+    68,
+    74
+   ]
+  },
+  {
+   "id": "ee2008v2-006",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Four operational years of experimental solar power plant MSE UM FERI",
+   "titleHr": "Četiri godine pogona eksperimentalne sunčeve elektrane MSE UM FERI",
+   "authors": [
+    "Sebastijan Seme",
+    "J. Voh",
+    "Ž. Plantić",
+    "J. Voršič"
+   ],
+   "keywordsEn": [
+    "Mikro sunčana elektrana",
+    "energetski pretvarač",
+    "viši harmonik",
+    "proizvodnje energije"
+   ],
+   "keywordsHr": [],
+   "page": 57,
+   "url": "proceedings/articles/ee2008v2-006.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=76",
+   "volumePages": [
+    76,
+    86
+   ]
+  },
+  {
+   "id": "ee2008v2-007",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Impact of dispersed generation on distribution systems reliability",
+   "titleHr": "Utjecaj disperzirane proizvodnje na pouzdanost distribucijskih sustava",
+   "authors": [
+    "Brane Hlebčar"
+   ],
+   "keywordsEn": [
+    "distribution networks",
+    "renewable energy sources",
+    "dispersed generation"
+   ],
+   "keywordsHr": [],
+   "page": 69,
+   "url": "proceedings/articles/ee2008v2-007.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=88",
+   "volumePages": [
+    88,
+    97
+   ]
+  },
+  {
+   "id": "ee2008v2-008",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Quality of distribution networks",
+   "titleHr": "Kvaliteta distribucijskih mreža",
+   "authors": [
+    "Brane Hlebčar"
+   ],
+   "keywordsEn": [
+    "power guality",
+    "voltage dips",
+    "overvoltages",
+    "harmonics",
+    "EN 50160"
+   ],
+   "keywordsHr": [],
+   "page": 79,
+   "url": "proceedings/articles/ee2008v2-008.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=98",
+   "volumePages": [
+    98,
+    107
+   ]
+  },
+  {
+   "id": "ee2008v2-009",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Renewable energy sources in compliance of Kyoto protocol targets: case study Of 42 MW wind field",
+   "titleHr": "Obnovljivi izvori energije kao doprinos Kyotskom protokolu na primjeru vjetroelektrane snage 42 MW",
+   "authors": [
+    "Ivan Čuljak",
+    "A. Šikanić",
+    "V. Koroman"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "Kyoto protokol",
+    "fleksibilni mehanizmi",
+    "vjetroelektrana",
+    "CO2"
+   ],
+   "page": 89,
+   "url": "proceedings/articles/ee2008v2-009.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=108",
+   "volumePages": [
+    108,
+    118
+   ]
+  },
+  {
+   "id": "ee2008v2-010",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Thermoacoustic device for conversion of solar energy to electricity",
+   "titleHr": "Termoakustički uređaj za konverziju sunčeve energije u elektricitet",
+   "authors": [
+    "Mihajlo Firak"
+   ],
+   "keywordsEn": [
+    "thermoacoustic",
+    "solar energy",
+    "linear alternator"
+   ],
+   "keywordsHr": [],
+   "page": 101,
+   "url": "proceedings/articles/ee2008v2-010.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=120",
+   "volumePages": [
+    120,
+    128
+   ]
+  },
+  {
+   "id": "ee2008v2-011",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Clean development mechanism versus energy and environment",
+   "titleHr": "Mehanizam čistog razvoja naspram energije i okoliša",
+   "authors": [
+    "Risto Ciconkov",
+    "A. Lazarevska"
+   ],
+   "keywordsEn": [
+    "energy",
+    "energy efficiency",
+    "greenhouse gas emission reductions",
+    "Kyoto protocol",
+    "clean development mechanism",
+    "climate change"
+   ],
+   "keywordsHr": [],
+   "page": 113,
+   "url": "proceedings/articles/ee2008v2-011.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=132",
+   "volumePages": [
+    132,
+    142
+   ]
+  },
+  {
+   "id": "ee2008v2-012",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "A scientific approach to the design of an energetic and environmental planning",
+   "titleHr": "Znanstveni pristup dizajnu energetskog planiranja i planiranja okoliša",
+   "authors": [
+    "Roberto Cipollone",
+    "V. Giovannangelo"
+   ],
+   "keywordsEn": [
+    "Energetic planning",
+    "environmental planning",
+    "sustainable development"
+   ],
+   "keywordsHr": [],
+   "page": 125,
+   "url": "proceedings/articles/ee2008v2-012.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=144",
+   "volumePages": [
+    144,
+    155
+   ]
+  },
+  {
+   "id": "ee2008v2-013",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "European strategies for minimizing climate change: opportunities and threats for Croatia",
+   "titleHr": "Europske strategije za ublaženje klimatske promjene: prilike i prijetnje za Hrvatsku",
+   "authors": [
+    "Ana-Maria Boromisa",
+    "M. Šućur",
+    "S. Tišma"
+   ],
+   "keywordsEn": [
+    "Croatia",
+    "EU",
+    "Kyoto Protocol",
+    "energy sector",
+    "Index of Sustainable Energy (ISE)"
+   ],
+   "keywordsHr": [],
+   "page": 137,
+   "url": "proceedings/articles/ee2008v2-013.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=156",
+   "volumePages": [
+    156,
+    167
+   ]
+  },
+  {
+   "id": "ee2008v2-014",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "A new standard for energy efficient buildings in Croatia",
+   "titleHr": "Novi standard za energetski učinkovite zgrade u Hrvatskoj",
+   "authors": [
+    "Mladen Sesartić",
+    "Z. Glasnović",
+    "A. Glasnović",
+    "T. Doerig",
+    "Lj. Matijašević",
+    "V. Filipan",
+    "A. Jukić",
+    "K. Margeta",
+    "I. Dejanović",
+    "A. Sesartić"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "zgrada",
+    "energetska učinkovitost",
+    "pasivni standard",
+    "Minergie standard",
+    "obnovljivi izvori energije"
+   ],
+   "page": 149,
+   "url": "proceedings/articles/ee2008v2-014.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=168",
+   "volumePages": [
+    168,
+    178
+   ]
+  },
+  {
+   "id": "ee2008v2-015",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "European internal market in energy and the importance of environmental protection",
+   "titleHr": "Europsko unutarnje tržište energije i važnost zaštite okoliša",
+   "authors": [
+    "T. Krope",
+    "V. Pozeb",
+    "D. Goricanec"
+   ],
+   "keywordsEn": [
+    "liberalisation",
+    "energy market",
+    "energy supply",
+    "environmental protection",
+    "renewable energy sources",
+    "sustainable development"
+   ],
+   "keywordsHr": [],
+   "page": 161,
+   "url": "proceedings/articles/ee2008v2-015.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=180",
+   "volumePages": [
+    180,
+    188
+   ]
+  },
+  {
+   "id": "ee2008v2-016",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Awareness rising by performing a representative survey in a business sector – agriculture",
+   "titleHr": "Svijest koja proizlazi iz reprezentativne studije u poslovnom sektoru – poljoprivreda",
+   "authors": [
+    "Ernst Schmautzer",
+    "R. Braunstein",
+    "W. Friedl"
+   ],
+   "keywordsEn": [
+    "agriculture",
+    "energy"
+   ],
+   "keywordsHr": [],
+   "page": 171,
+   "url": "proceedings/articles/ee2008v2-016.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=190",
+   "volumePages": [
+    190,
+    196
+   ]
+  },
+  {
+   "id": "ee2008v2-017",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "The application of patent information and protection of inventions in research, development and business decision-making",
+   "titleHr": "Uporaba patentnih informacija i zaštita izuma u istraživanju, razvoju i poslovnom odlučivanju",
+   "authors": [
+    "Bojan Benko",
+    "I. Bošnjaković",
+    "M. Mlinac-Mišak"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "petentne informacije",
+    "zaštita izuma"
+   ],
+   "page": 179,
+   "url": "proceedings/articles/ee2008v2-017.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=198",
+   "volumePages": [
+    198,
+    208
+   ]
+  },
+  {
+   "id": "ee2008v2-018",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "System for remote forest fire detection",
+   "titleHr": "Sustav za daljinsku detekciju šumskih požara",
+   "authors": [
+    "Darko Kolarić",
+    "K. Skala"
+   ],
+   "keywordsEn": [
+    "remote detection",
+    "forest fire",
+    "IR camera",
+    "thermographia",
+    "remote forest fire detection (RFFD) system"
+   ],
+   "keywordsHr": [],
+   "page": 191,
+   "url": "proceedings/articles/ee2008v2-018.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=210",
+   "volumePages": [
+    210,
+    219
+   ]
+  },
+  {
+   "id": "ee2008v2-019",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Sustainable buildings and environment: the study on life cycle sustainable practice in Croatian hotels",
+   "titleHr": "Održiva gradnja i okoliš: studija o primjeni održivih principa tijekom životnog ciklusa hotela u Hrvatskoj",
+   "authors": [
+    "Irena Peršić-Živadinov"
+   ],
+   "keywordsEn": [
+    "sustainable building",
+    "environment",
+    "greenhouse gases",
+    "global warming",
+    "energy",
+    "tourism",
+    "hotel"
+   ],
+   "keywordsHr": [],
+   "page": 201,
+   "url": "proceedings/articles/ee2008v2-019.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=220",
+   "volumePages": [
+    220,
+    224
+   ]
+  },
+  {
+   "id": "ee2008v2-020",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Developing the environmental legislation on ship recycling",
+   "titleHr": "Razvijanje okolišne legislative za recikliranje brodova",
+   "authors": [
+    "Axel Luttenberger"
+   ],
+   "keywordsEn": [
+    "ship recycling",
+    "waste shipment",
+    "environmental legislation",
+    "hazardous material"
+   ],
+   "keywordsHr": [],
+   "page": 207,
+   "url": "proceedings/articles/ee2008v2-020.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=226",
+   "volumePages": [
+    226,
+    233
+   ]
+  },
+  {
+   "id": "ee2008v2-021",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Renewable energy sources in the world and in Croatia – present status and prospectives",
+   "titleHr": "Obnovljivi izvori energije u svijetu i u Hrvatskoj - današnje stanje i perspektive",
+   "authors": [
+    "Natko Urli"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "obnovljivi izvori energije",
+    "fotonaponska tehnologija",
+    "projekcije razvoja"
+   ],
+   "page": 217,
+   "url": "proceedings/articles/ee2008v2-021.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=236",
+   "volumePages": [
+    236,
+    245
+   ]
+  },
+  {
+   "id": "ee2008v2-022",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Solar radiation measurements and pyranometer calibration at DHMZ",
+   "titleHr": "Mjerenje sunčeva zračenja i umjeravanje piranometara u okviru DHMZ-a",
+   "authors": [
+    "Krunoslav Premec"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "Sunčevo zračenje",
+    "piranometri",
+    "umjeravanje",
+    "sljedivost"
+   ],
+   "page": 227,
+   "url": "proceedings/articles/ee2008v2-022.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=246",
+   "volumePages": [
+    246,
+    254
+   ]
+  },
+  {
+   "id": "ee2008v2-023",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Building integrated photovoltaics (BIPV) in Romania",
+   "titleHr": "Građenje integriranih fotonaponskih ćelija u Rumunjskoj",
+   "authors": [
+    "Laurentiu Fara",
+    "A.–M. Dabija",
+    "S. Fara",
+    "D. Finta",
+    "M. Iancu",
+    "M. Paulescu"
+   ],
+   "keywordsEn": [
+    "building integrated PV",
+    "distributed solar architecture",
+    "pilot buildings"
+   ],
+   "keywordsHr": [],
+   "page": 237,
+   "url": "proceedings/articles/ee2008v2-023.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=256",
+   "volumePages": [
+    256,
+    265
+   ]
+  },
+  {
+   "id": "ee2008v2-024",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Enhanced geothermal systems – the usage of CO2 as heat transmission fluid",
+   "titleHr": "Poboljšani geotermalni sustavi - korištenje CO2 kao fluida za prijenos topline",
+   "authors": [
+    "Domagoj Vulin",
+    "T. Kurevija",
+    "M. Golub"
+   ],
+   "keywordsEn": [
+    "hot dry rock",
+    "enhanced geothermal systems",
+    "CO2 trapping",
+    "renewable energy",
+    "rock properties from deep formations",
+    "supercritical CO2"
+   ],
+   "keywordsHr": [],
+   "page": 247,
+   "url": "proceedings/articles/ee2008v2-024.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=266",
+   "volumePages": [
+    266,
+    277
+   ]
+  },
+  {
+   "id": "ee2008v2-025",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Geothermal water – renewable, ecologically acceptable and multipurpose energy potential",
+   "titleHr": "Geotermalna voda - obnovljiv, ekološki prihvatljiv i višenamjenski energetski potencijal",
+   "authors": [
+    "Siniša Horvat",
+    "A. Getliher"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "geotermalna energija",
+    "geotermalni projekti u Hrvatskoj",
+    "geotermalno polje"
+   ],
+   "page": 259,
+   "url": "proceedings/articles/ee2008v2-025.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=278",
+   "volumePages": [
+    278,
+    286
+   ]
+  },
+  {
+   "id": "ee2008v2-026",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Thermal stratification effect on the performance of a solar DHW system",
+   "titleHr": "Utjecaj toplinske slojevitosti na učinkovitost solarnog sustava za pripremu potrošne tople vode",
+   "authors": [
+    "P. Géczy-Víg",
+    "I. Farkas"
+   ],
+   "keywordsEn": [
+    "DHW system",
+    "special heat exchanger",
+    "thermal stratification",
+    "performance"
+   ],
+   "keywordsHr": [],
+   "page": 271,
+   "url": "proceedings/articles/ee2008v2-026.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=290",
+   "volumePages": [
+    290,
+    298
+   ]
+  },
+  {
+   "id": "ee2008v2-027",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Cost-effectivness survey of a small photovoltaic system in Croatia",
+   "titleHr": "Analiza profitabilnosti malog fotonaponskog sustava u Hrvatskoj",
+   "authors": [
+    "Mario Tomeković",
+    "V. Filipan"
+   ],
+   "keywordsEn": [
+    "renewable energy",
+    "photovoltaic",
+    "grid-connected system",
+    "cost-effectiveness",
+    "stimulated price",
+    "greenhouse gas emission"
+   ],
+   "keywordsHr": [],
+   "page": 281,
+   "url": "proceedings/articles/ee2008v2-027.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=300",
+   "volumePages": [
+    300,
+    309
+   ]
+  },
+  {
+   "id": "ee2008v2-028",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Impact of adaptive airfoils on wind turbine working characteristics",
+   "titleHr": "Utjecaj prilagodljivih aeroprofila na radne karakteristike vjetroturbina",
+   "authors": [
+    "Branko Klarin",
+    "I. Pehnec"
+   ],
+   "keywordsEn": [
+    "adaptive airfoil",
+    "wind turbine airfoil",
+    "wind turbine blade",
+    "wind turbine regulation"
+   ],
+   "keywordsHr": [],
+   "page": 291,
+   "url": "proceedings/articles/ee2008v2-028.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=310",
+   "volumePages": [
+    310,
+    320
+   ]
+  },
+  {
+   "id": "ee2008v2-029",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Expert system for the selection of wind turbine blade airfoils",
+   "titleHr": "Ekspertni sustav za izbor profila lopatice vjetrogeneratora",
+   "authors": [
+    "Dean Ratković",
+    "Z. Milas"
+   ],
+   "keywordsEn": [
+    "wind turbine",
+    "airfoil",
+    "expert system"
+   ],
+   "keywordsHr": [],
+   "page": 303,
+   "url": "proceedings/articles/ee2008v2-029.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=322",
+   "volumePages": [
+    322,
+    331
+   ]
+  },
+  {
+   "id": "ee2008v2-030",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Renewable energy from biomass: open questions concerning land requirements and yield",
+   "titleHr": "Obnovljiva energija iz biomase: otvorena pitanja vezana za zahtjeve tla i uroda",
+   "authors": [
+    "O. Nestroy"
+   ],
+   "keywordsEn": [
+    "climatic change",
+    "first-generation bio-fuels",
+    "second-generation bio-fuels"
+   ],
+   "keywordsHr": [],
+   "page": 313,
+   "url": "proceedings/articles/ee2008v2-030.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=332",
+   "volumePages": [
+    332,
+    337
+   ]
+  },
+  {
+   "id": "ee2008v2-031",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Preliminary tests on experimental isothermal NSC-engine PROBA3AS for development of the new isothermal solar engine NSC-PROSUN2000",
+   "titleHr": "Prethodna ispitivanja eksperimentalnog izotermalnog NSC-motora PROBA3AS za razvoj novog izotermalnog solarnog motora NSC-PROSUN2000",
+   "authors": [
+    "Wilhelm Servis",
+    "V. Medica"
+   ],
+   "keywordsEn": [
+    "NSC-Concept",
+    "isothermal NSC-Process",
+    "isothermal NSC-engine",
+    "direct engine heating",
+    "concentrated solar energy",
+    "alternative heat energy sources",
+    "direct engine cooling"
+   ],
+   "keywordsHr": [],
+   "page": 319,
+   "url": "proceedings/articles/ee2008v2-031.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=338",
+   "volumePages": [
+    338,
+    351
+   ]
+  },
+  {
+   "id": "ee2008v2-032",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Analysis of usage justification of micro trigeneration systems with absorption chillers fired by natural gas",
+   "titleHr": "Analiza opravdanosti primjene mikro-trigeneracijskih sustava s apsorcijskim rashladnim uređajima pogonjenih prirodnim plinom",
+   "authors": [
+    "Aleksandar Božunović",
+    "Z. Prelec",
+    "B. Pavković"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "mikro-trigeneracijski sustav",
+    "emisije ispušnih plinova",
+    "apsorpcijski rashladni uređaj"
+   ],
+   "page": 333,
+   "url": "proceedings/articles/ee2008v2-032.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=352",
+   "volumePages": [
+    352,
+    367
+   ]
+  },
+  {
+   "id": "ee2008v2-033",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Efficiency displays and analyses of the 115 MW combined cycle cogeneration Power plant TE-TO Zagreb",
+   "titleHr": "Prikaz i analiza učinkovitosti novog kombikogeneracijskog postrojenja snage 115 MW TE-TO Zagreb",
+   "authors": [
+    "Branko Staniša",
+    "P. Jukić",
+    "A. Mataković"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "Kombikogeneracijsko postrojenje",
+    "zajednička proizvodnja električne i toplinske energije",
+    "analiza učinkovitosti rada postrojenja"
+   ],
+   "page": 349,
+   "url": "proceedings/articles/ee2008v2-033.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=368",
+   "volumePages": [
+    368,
+    375
+   ]
+  },
+  {
+   "id": "ee2008v2-034",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Economic efficiency of rotary heat regenerator operation",
+   "titleHr": "Ekonomska učinkovitost rada rotirajućeg regeneratora topline",
+   "authors": [
+    "D. Dobersek",
+    "D. Goricanec",
+    "J. Krope"
+   ],
+   "keywordsEn": [
+    "rotary heat regenerator",
+    "heat regeneration",
+    "heat recovery",
+    "heat savings",
+    "average daily temperature",
+    "economy",
+    "dynamic economic method"
+   ],
+   "keywordsHr": [],
+   "page": 357,
+   "url": "proceedings/articles/ee2008v2-034.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=376",
+   "volumePages": [
+    376,
+    384
+   ]
+  },
+  {
+   "id": "ee2008v2-035",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Solar energy as valuable source of heat energy in seawater desalination",
+   "titleHr": "Sunčeva energija kao vrijedan izvor toplinske energije za desalinizaciju morske vode",
+   "authors": [
+    "Igor Sutlović",
+    "M. Maričić"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [],
+   "page": 367,
+   "url": "proceedings/articles/ee2008v2-035.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=386",
+   "volumePages": [
+    386,
+    393
+   ]
+  },
+  {
+   "id": "ee2008v2-036",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "The controller for solar-hydrogen stand-alone power system (SAPS)",
+   "titleHr": "Regulator za solarno-vodikov izolirani energetski sustav (IES)",
+   "authors": [
+    "Almir Sedić",
+    "M. Firak",
+    "A. Đukić"
+   ],
+   "keywordsEn": [
+    "controller",
+    "solar-hydrogen",
+    "stand-alone power system",
+    "SAPS"
+   ],
+   "keywordsHr": [],
+   "page": 375,
+   "url": "proceedings/articles/ee2008v2-036.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=394",
+   "volumePages": [
+    394,
+    403
+   ]
+  },
+  {
+   "id": "ee2008v2-037",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Numerical analysis of experimental Stirling engine PROBA3AS",
+   "titleHr": "Numerička analiza eksperimentalnog Stirling motora PROBA3AS",
+   "authors": [
+    "Vladimir Medica",
+    "W. Servis"
+   ],
+   "keywordsEn": [
+    "Numerical simulations",
+    "NSC concept",
+    "Stirling engine",
+    "solar energy"
+   ],
+   "keywordsHr": [],
+   "page": 385,
+   "url": "proceedings/articles/ee2008v2-037.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=404",
+   "volumePages": [
+    404,
+    413
+   ]
+  },
+  {
+   "id": "ee2008v2-038",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Possibility of using rigid sail (wing) for additional ship propulsion",
+   "titleHr": "Mogućnosti korištenja krutog jedra (krila) kao dopunskog prigona broda",
+   "authors": [
+    "Branko Klarin",
+    "A. Vukman",
+    "I. Barišić"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "motorni jedrenjak",
+    "dopunski pogon broda",
+    "kruto jedro",
+    "aeroprofil"
+   ],
+   "page": 395,
+   "url": "proceedings/articles/ee2008v2-038.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=414",
+   "volumePages": [
+    414,
+    424
+   ]
+  },
+  {
+   "id": "ee2008v2-039",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Connection of potential wind energy with the weather situations in Hungary",
+   "titleHr": "Povezanost potencijalne energije vjetra s vremenskim prilikama u Mađarskoj",
+   "authors": [
+    "Károly Tar"
+   ],
+   "keywordsEn": [
+    "specific wind power",
+    "trigonometric polynomial",
+    "daily air-flow situations"
+   ],
+   "keywordsHr": [],
+   "page": 407,
+   "url": "proceedings/articles/ee2008v2-039.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=426",
+   "volumePages": [
+    426,
+    436
+   ]
+  },
+  {
+   "id": "ee2008v2-040",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Windlift of water",
+   "titleHr": "Vjetro-dizalo vode",
+   "authors": [
+    "Vinko Mišević",
+    "Z. Sertić"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "kinetička energija vjetra",
+    "voda",
+    "akumulacija vode",
+    "hidroelektrana"
+   ],
+   "page": 419,
+   "url": "proceedings/articles/ee2008v2-040.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=438",
+   "volumePages": [
+    438,
+    446
+   ]
+  },
+  {
+   "id": "ee2008v2-041",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Renewable energy resources management – biomass",
+   "titleHr": "Gospodarenje obnovljivim izvorima energije - biomasom",
+   "authors": [
+    "Vinko Mišević",
+    "A. Trento"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [],
+   "page": 429,
+   "url": "proceedings/articles/ee2008v2-041.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=448",
+   "volumePages": [
+    448,
+    457
+   ]
+  },
+  {
+   "id": "ee2008v2-042",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Trigeneration system for the University campus of Rijeka",
+   "titleHr": "Trigeneracijski sustav za Sveučilišni kampus u Rijeci",
+   "authors": [
+    "Bernard Franković",
+    "Ž. Dubrović",
+    "B. Jurdana"
+   ],
+   "keywordsEn": [
+    "urban planning",
+    "municipal infrastructure",
+    "thermal power system",
+    "heating",
+    "cooling",
+    "natural gas",
+    "cogeneration",
+    "trigeneration",
+    "heating plant/thermal power plant"
+   ],
+   "keywordsHr": [],
+   "page": 439,
+   "url": "proceedings/articles/ee2008v2-042.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=458",
+   "volumePages": [
+    458,
+    465
+   ]
+  },
+  {
+   "id": "ee2008v2-043",
+   "collection": "ee",
+   "edition": "EE 2008",
+   "year": 2008,
+   "volumeEn": "Energy and the Environment 2008 (21st) · Vol. II",
+   "volumeHr": "Energija i okoliš 2008. (21.) · Sv. II",
+   "titleEn": "Renewable energy sources in Coratia – today and in the future",
+   "titleHr": "Obnovljivi izvori energije u Hrvatskoj – danas i u budućnosti",
+   "authors": [
+    "Bernard Franković",
+    "A. Trp",
+    "K. Lenić",
+    "I. Bonefačić",
+    "I. Wolf",
+    "P. Blecich"
+   ],
+   "keywordsEn": [],
+   "keywordsHr": [
+    "obnovljivi izvori energije",
+    "sunčeva energija",
+    "energija vjetra",
+    "geotermalna energija",
+    "energija iz biomase i otpadaka"
+   ],
+   "page": 447,
+   "url": "proceedings/articles/ee2008v2-043.pdf",
+   "volumeUrl": "proceedings/EE2008_Zbornik_Vol2.pdf#page=466",
+   "volumePages": [
+    466,
+    483
    ]
   },
   {
