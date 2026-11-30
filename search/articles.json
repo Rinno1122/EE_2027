@@ -6272,7 +6272,13 @@
    "authors": [
     "M. Koric"
    ],
-   "keywordsEn": [],
+   "keywordsEn": [
+    "Model of the Real Solar Domestic Hot Water System (RSDHWS)",
+    "Thermal Performance Efficiency",
+    "Solar Energy Receiver (SER)",
+    "Region of former SFRY",
+    "TERMOSOLAR1BS Software"
+   ],
    "keywordsHr": [],
    "page": null,
    "url": "proceedings/Eurosun2012/Topic%201%20-%20Solar%20Heating%20Systems/011%20Koric.pdf"
@@ -7054,7 +7060,13 @@
     "E. Onochie",
     "C. Ajuwa"
    ],
-   "keywordsEn": [],
+   "keywordsEn": [
+    "Vapor absorption refrigeration",
+    "mechanical solution pump",
+    "untracked flat-plate solar collectors",
+    "receiver–generator–riser tubes– separator assembly (vapor bubble pump)",
+    "methanol flow rate"
+   ],
    "keywordsHr": [],
    "page": null,
    "url": "proceedings/Eurosun2012/Topic%202%20-%20Solar%20Cooling%20Systems/039%20Onochie%20et%20al.pdf"
@@ -7315,7 +7327,12 @@
     "O. Molina",
     "C. Ruiz"
    ],
-   "keywordsEn": [],
+   "keywordsEn": [
+    "Absorption system",
+    "exergy analysis",
+    "air conditioning",
+    "solar collector"
+   ],
    "keywordsHr": [],
    "page": null,
    "url": "proceedings/Eurosun2012/Topic%202%20-%20Solar%20Cooling%20Systems/108%20Rodriguez%20et%20al.pdf"
@@ -9672,7 +9689,7 @@
     "P. Manthirapathy"
    ],
    "keywordsEn": [
-    "— Photovoltaic cell",
+    "Photovoltaic cell",
     "Z-Source inverter",
     "MPPT"
    ],
@@ -10186,7 +10203,7 @@
     "3D urban models",
     "solar energy potential assessment",
     "Digital Surface Model",
-    "„smart city“ service"
+    "smart city service"
    ],
    "keywordsHr": [],
    "page": null,
