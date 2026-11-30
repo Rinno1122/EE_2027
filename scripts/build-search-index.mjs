@@ -68,6 +68,7 @@ for (const a of articles) {
       volumeHr: a.volumeHr,
       page: a.page ? String(a.page) : '',
       pdf: a.url,
+      volumePdf: a.volumeUrl || '',
     },
     filters: { edition: [a.edition] },
     sort: { year: String(a.year) },

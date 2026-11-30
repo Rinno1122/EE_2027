@@ -6952,6 +6952,7 @@
           keywords: 'Keywords',
           page: 'p.',
           openPdf: 'Open PDF',
+          fullVolume: 'Full proceedings',
         },
         hr: {
           placeholder: 'Autor, naslov ili ključna riječ, npr. Franković, dizalica topline, bioplin',
@@ -6969,6 +6970,7 @@
           keywords: 'Ključne riječi',
           page: 'str.',
           openPdf: 'Otvori PDF',
+          fullVolume: 'Cijeli zbornik',
         },
       };
 
@@ -7043,6 +7045,9 @@
         const volume = (isHr ? m.volumeHr : m.volumeEn) || m.edition;
         const href = new URL(m.pdf, document.baseURI).href;
         const pageLabel = m.page ? ` · ${t().page} ${escapeHtml(m.page)}` : '';
+        const volumeLink = m.volumePdf
+          ? ` · <a href="${escapeHtml(new URL(m.volumePdf, document.baseURI).href)}" target="_blank" rel="noopener noreferrer" class="underline decoration-slate-300 hover:text-solar">${escapeHtml(t().fullVolume)}</a>`
+          : '';
         const chips = kw
           ? `<p class="mt-2 flex flex-wrap gap-1.5" aria-label="${escapeHtml(t().keywords)}">${kw
               .split(/,\s*/)
@@ -7054,7 +7059,7 @@
         return `<li class="py-4">
             <div class="flex flex-wrap items-center gap-2 mb-1.5">
               <span class="px-2.5 py-0.5 rounded-full ${m.edition && m.edition.startsWith('EuroSun') ? 'bg-solar text-white' : 'bg-solar-soft text-solar'} text-[11px] font-bold">${escapeHtml(m.edition)}</span>
-              <span class="text-[11px] text-slate-500">${escapeHtml(volume)}${pageLabel}</span>
+              <span class="text-[11px] text-slate-500">${escapeHtml(volume)}${pageLabel}${volumeLink}</span>
             </div>
             <a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer" class="group inline-flex items-start gap-1.5 font-display font-bold text-navy hover:text-solar text-sm sm:text-base leading-snug">
               <span>${hl(primary)}</span>
