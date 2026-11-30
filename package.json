@@ -1,0 +1,11 @@
+{
+  "name": "ee2027-website",
+  "private": true,
+  "description": "EE 2027 congress website (static, GitHub Pages)",
+  "scripts": {
+    "build:search": "node scripts/build-search-index.mjs"
+  },
+  "devDependencies": {
+    "pagefind": "1.6.0"
+  }
+}

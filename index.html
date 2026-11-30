@@ -2433,6 +2433,56 @@
           </div>
         </div>
 
+        <!-- Proceedings Article Search (Pagefind index in /pagefind, built by scripts/build-search-index.mjs) -->
+        <div id="articleSearch" role="search" class="rounded-2xl bg-white border border-slate-200/90 shadow-sm p-5 sm:p-6 mb-8">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-3 mb-4">
+            <div>
+              <h3 class="font-display font-bold text-navy text-lg sm:text-xl mb-1" data-i18n="archive.searchTitle">Search the Proceedings</h3>
+              <p class="text-sm text-slate-600 leading-relaxed max-w-3xl" data-i18n="archive.searchDesc">
+                Find papers from the EE 2010–2016 proceedings and EuroSun 2012 by author name, article title or keyword.
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3">
+            <div class="relative flex-1">
+              <label for="articleSearchInput" class="sr-only" data-i18n="archive.searchLabel">Search articles</label>
+              <svg class="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 10.5a6.5 6.5 0 11-13 0 6.5 6.5 0 0113 0z" />
+              </svg>
+              <input
+                id="articleSearchInput"
+                type="search"
+                autocomplete="off"
+                spellcheck="false"
+                placeholder="Author, title or keyword, e.g. Franković, heat pump, biogas"
+                class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-200 bg-slate-50/60 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-solar focus:bg-white"
+              />
+            </div>
+            <label for="articleSearchEdition" class="sr-only" data-i18n="archive.searchEditionLabel">Edition</label>
+            <select
+              id="articleSearchEdition"
+              class="sm:w-52 px-4 py-3 rounded-xl border border-slate-200 bg-white text-sm text-slate-700 focus:outline-none focus:ring-2 focus:ring-solar"
+            >
+              <option value="" data-i18n="archive.searchAllEditions">All editions</option>
+              <option value="EE 2016">EE 2016</option>
+              <option value="EE 2014">EE 2014</option>
+              <option value="EE 2012">EE 2012</option>
+              <option value="EE 2010">EE 2010</option>
+              <option value="EuroSun 2012">EuroSun 2012</option>
+            </select>
+          </div>
+          <p id="articleSearchStatus" class="mt-3 text-xs text-slate-500 min-h-[1rem]" aria-live="polite"></p>
+          <ol id="articleSearchResults" class="mt-2 divide-y divide-slate-100"></ol>
+          <div class="mt-3 text-center">
+            <button
+              id="articleSearchMore"
+              type="button"
+              class="hidden px-4 py-2 rounded-xl border border-slate-200 bg-white hover:border-solar hover:text-solar text-sm font-semibold text-navy transition-colors"
+              data-i18n="archive.searchMore"
+            >Show more results</button>
+          </div>
+        </div>
+
         <!-- Past Congress Editions Grid -->
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-8">
 
@@ -3566,6 +3616,12 @@
           'archive.title': 'Previous Conferences',
           'archive.subtitle': 'Explore archived editions of the International Congress Energy and the Environment in Opatija, preserved from the former Croatian Solar Energy Association website (www.hsse.hr) via the Internet Archive.',
           'archive.browseAll': 'Browse Full HSSE Web Archive',
+          'archive.searchTitle': 'Search the Proceedings',
+          'archive.searchDesc': 'Find papers from the EE 2010–2016 proceedings and EuroSun 2012 by author name, article title or keyword.',
+          'archive.searchLabel': 'Search articles',
+          'archive.searchEditionLabel': 'Edition',
+          'archive.searchAllEditions': 'All editions',
+          'archive.searchMore': 'Show more results',
           'archive.dlPdf': 'Proceedings PDF',
           'archive.dlVol1': 'Vol. I PDF',
           'archive.dlVol2': 'Vol. II PDF',
@@ -4068,6 +4124,12 @@
           'archive.title': 'Prethodni kongresi',
           'archive.subtitle': 'Istražite arhivirana izdanja međunarodnog kongresa Energija i okoliš u Opatiji, sačuvana s nekadašnjih mrežnih stranica Hrvatskog saveza za sunčevu energiju (www.hsse.hr) putem Internet Archivea.',
           'archive.browseAll': 'Pregledaj cijelu web arhivu HSSE-a',
+          'archive.searchTitle': 'Pretraživanje zbornika radova',
+          'archive.searchDesc': 'Pronađite radove iz zbornika EE 2010. – 2016. i EuroSun 2012 prema imenu autora, naslovu rada ili ključnim riječima.',
+          'archive.searchLabel': 'Pretraži radove',
+          'archive.searchEditionLabel': 'Izdanje',
+          'archive.searchAllEditions': 'Sva izdanja',
+          'archive.searchMore': 'Prikaži još rezultata',
           'archive.dlPdf': 'Zbornik PDF',
           'archive.dlVol1': 'Vol. I PDF',
           'archive.dlVol2': 'Vol. II PDF',
@@ -6864,6 +6926,216 @@
           });
         }
       });
+    })();
+  </script>
+
+  <!-- Proceedings article search (Pagefind). Index lives in ./pagefind and is rebuilt with `npm run build:search`. -->
+  <script>
+    (function () {
+      const input = document.getElementById('articleSearchInput');
+      const editionSel = document.getElementById('articleSearchEdition');
+      const statusEl = document.getElementById('articleSearchStatus');
+      const listEl = document.getElementById('articleSearchResults');
+      const moreBtn = document.getElementById('articleSearchMore');
+      if (!input || !editionSel || !statusEl || !listEl || !moreBtn) return;
+
+      const PAGE_SIZE = 10;
+      const UI = {
+        en: {
+          placeholder: 'Author, title or keyword, e.g. Franković, heat pump, biogas',
+          loading: 'Loading search index…',
+          searching: 'Searching…',
+          none: 'No articles match your search.',
+          count: (n) => (n === 1 ? '1 article found' : `${n} articles found`),
+          error: 'Search is unavailable right now. Please try again later.',
+          authors: 'Authors',
+          keywords: 'Keywords',
+          page: 'p.',
+          openPdf: 'Open PDF',
+        },
+        hr: {
+          placeholder: 'Autor, naslov ili ključna riječ, npr. Franković, dizalica topline, bioplin',
+          loading: 'Učitavanje indeksa pretraživanja…',
+          searching: 'Pretraživanje…',
+          none: 'Nema radova koji odgovaraju upitu.',
+          count: (n) => {
+            const m10 = n % 10, m100 = n % 100;
+            if (m10 === 1 && m100 !== 11) return `Pronađen ${n} rad`;
+            if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return `Pronađena ${n} rada`;
+            return `Pronađeno ${n} radova`;
+          },
+          error: 'Pretraživanje trenutno nije dostupno. Pokušajte ponovno kasnije.',
+          authors: 'Autori',
+          keywords: 'Ključne riječi',
+          page: 'str.',
+          openPdf: 'Otvori PDF',
+        },
+      };
+
+      const lang = () => (document.documentElement.lang === 'hr' ? 'hr' : 'en');
+      const t = () => UI[lang()];
+
+      let pagefindPromise = null;
+      let current = { results: [], data: [], shown: 0, query: '' };
+      let runId = 0;
+
+      function loadPagefind() {
+        if (!pagefindPromise) {
+          const url = new URL('pagefind/pagefind.js', document.baseURI).href;
+          pagefindPromise = import(url).then(async (pf) => {
+            await pf.options({ excerptLength: 0 });
+            await pf.init();
+            return pf;
+          });
+          pagefindPromise.catch(() => {
+            pagefindPromise = null;
+          });
+        }
+        return pagefindPromise;
+      }
+
+      const escapeHtml = (s) =>
+        String(s || '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+
+      // Highlight query words at word starts, ignoring Croatian diacritics (c ≈ č/ć, s ≈ š, z ≈ ž, d ≈ đ).
+      const LETTER_CLASS = { c: '[cčć]', s: '[sš]', z: '[zž]', d: '(?:d|đ|dj)', e: '[eé]', a: '[aáä]', o: '[oóö]', u: '[uúü]', i: '[ií]' };
+      function highlighter(query) {
+        const words = (query || '')
+          .normalize('NFKD')
+          .replace(/[̀-ͯ]/g, '')
+          .toLowerCase()
+          .split(/[^a-z0-9đ]+/)
+          .filter((w) => w.length >= 2);
+        if (!words.length) return (s) => escapeHtml(s);
+        const pattern = words
+          .map((w) => w.split('').map((ch) => LETTER_CLASS[ch] || ch.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join(''))
+          .join('|');
+        const re = new RegExp(`(^|[^\\p{L}\\p{N}])(${pattern})`, 'giu');
+        return (s) =>
+          escapeHtml(s).replace(re, (m, pre, word) => `${pre}<mark class="bg-amber-100 text-navy rounded px-0.5">${word}</mark>`);
+      }
+
+      // Pagefind matches word prefixes, so trimming common Croatian case endings lets
+      // "dizalica topline" also find "dizalice", "dizalici", "toplinske" etc.
+      const HR_ENDINGS = ['ijama', 'skih', 'skog', 'skom', 'skoj', 'ama', 'ima', 'ega', 'oga', 'ome', 'emu', 'omu',
+        'ske', 'ski', 'ska', 'sko', 'nih', 'nog', 'nom', 'noj', 'ih', 'og', 'om', 'im', 'em', 'oj', 'a', 'e', 'i', 'u', 'o'];
+      function trimEndings(query) {
+        return query
+          .split(/\s+/)
+          .map((w) => {
+            if (w.length < 6 || /[^\p{L}]/u.test(w)) return w;
+            const end = HR_ENDINGS.find((e) => w.toLowerCase().endsWith(e) && w.length - e.length >= 4);
+            return end ? w.slice(0, -end.length) : w;
+          })
+          .join(' ');
+      }
+
+      function setStatus(msg) {
+        statusEl.textContent = msg || '';
+      }
+
+      function renderItem(d, hl) {
+        const m = d.meta || {};
+        const isHr = lang() === 'hr';
+        const primary = (isHr ? m.titleHr : m.titleEn) || m.titleEn || m.titleHr || m.title;
+        const secondary = [m.titleEn, m.titleHr].find((x) => x && x !== primary) || '';
+        const kw = [isHr ? m.keywordsHr : m.keywordsEn, isHr ? m.keywordsEn : m.keywordsHr].find((x) => x) || '';
+        const volume = (isHr ? m.volumeHr : m.volumeEn) || m.edition;
+        const href = new URL(m.pdf, document.baseURI).href;
+        const pageLabel = m.page ? ` · ${t().page} ${escapeHtml(m.page)}` : '';
+        const chips = kw
+          ? `<p class="mt-2 flex flex-wrap gap-1.5" aria-label="${escapeHtml(t().keywords)}">${kw
+              .split(/,\s*/)
+              .filter(Boolean)
+              .slice(0, 8)
+              .map((k) => `<span class="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 text-[11px]">${hl(k)}</span>`)
+              .join('')}</p>`
+          : '';
+        return `<li class="py-4">
+            <div class="flex flex-wrap items-center gap-2 mb-1.5">
+              <span class="px-2.5 py-0.5 rounded-full ${m.edition && m.edition.startsWith('EuroSun') ? 'bg-solar text-white' : 'bg-solar-soft text-solar'} text-[11px] font-bold">${escapeHtml(m.edition)}</span>
+              <span class="text-[11px] text-slate-500">${escapeHtml(volume)}${pageLabel}</span>
+            </div>
+            <a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer" class="group inline-flex items-start gap-1.5 font-display font-bold text-navy hover:text-solar text-sm sm:text-base leading-snug">
+              <span>${hl(primary)}</span>
+              <svg class="mt-1 w-3.5 h-3.5 shrink-0 opacity-60 group-hover:opacity-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+              <span class="sr-only">(${escapeHtml(t().openPdf)})</span>
+            </a>
+            ${secondary ? `<p class="text-xs text-slate-500 italic mt-0.5">${hl(secondary)}</p>` : ''}
+            <p class="text-xs sm:text-sm text-slate-700 mt-1.5"><span class="sr-only">${escapeHtml(t().authors)}: </span>${hl(m.authors)}</p>
+            ${chips}
+          </li>`;
+      }
+
+      function renderAll() {
+        const hl = highlighter(current.query);
+        listEl.innerHTML = current.data.map((d) => renderItem(d, hl)).join('');
+        moreBtn.classList.toggle('hidden', current.shown >= current.results.length);
+      }
+
+      async function showMore() {
+        const id = runId;
+        const slice = current.results.slice(current.shown, current.shown + PAGE_SIZE);
+        const data = await Promise.all(slice.map((r) => r.data()));
+        if (id !== runId) return;
+        current.data = current.data.concat(data);
+        current.shown += slice.length;
+        renderAll();
+      }
+
+      async function runSearch() {
+        const id = ++runId;
+        const query = input.value.trim();
+        const edition = editionSel.value;
+        if (!query && !edition) {
+          current = { results: [], data: [], shown: 0, query: '' };
+          listEl.innerHTML = '';
+          moreBtn.classList.add('hidden');
+          setStatus('');
+          return;
+        }
+        setStatus(pagefindPromise ? t().searching : t().loading);
+        try {
+          const pf = await loadPagefind();
+          if (id !== runId) return;
+          const opts = edition ? { filters: { edition } } : {};
+          if (!query) opts.sort = { year: 'desc' };
+          const term = query ? trimEndings(query) : null;
+          const search = await pf.debouncedSearch(term, opts, 200);
+          if (search === null || id !== runId) return;
+          current = { results: search.results, data: [], shown: 0, query: term || '' };
+          if (!search.results.length) {
+            listEl.innerHTML = '';
+            moreBtn.classList.add('hidden');
+            setStatus(t().none);
+            return;
+          }
+          setStatus(t().count(search.results.length));
+          await showMore();
+        } catch (err) {
+          console.error('Article search error:', err);
+          if (id === runId) setStatus(t().error);
+        }
+      }
+
+      function applySearchLanguage() {
+        input.placeholder = t().placeholder;
+        if (current.results.length) {
+          setStatus(t().count(current.results.length));
+          renderAll();
+        } else if (statusEl.textContent) {
+          runSearch();
+        }
+      }
+
+      input.addEventListener('input', runSearch);
+      input.addEventListener('focus', () => loadPagefind().catch(() => {}), { once: true });
+      editionSel.addEventListener('change', runSearch);
+      moreBtn.addEventListener('click', showMore);
+
+      // The site switches language by setting <html lang>; re-render the search UI when that happens.
+      new MutationObserver(applySearchLanguage).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+      applySearchLanguage();
     })();
   </script>
 </body>
