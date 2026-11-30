@@ -339,7 +339,7 @@
               <button type="button" role="menuitem" data-nav-page="registration" class="dropdown-nav-item w-full text-left px-3.5 py-2 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-white transition-colors" data-i18n="nav.registration">Registration</button>
               <button type="button" role="menuitem" data-nav-page="committees" class="dropdown-nav-item w-full text-left px-3.5 py-2 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-white transition-colors" data-i18n="nav.committees">Committees</button>
               <button type="button" role="menuitem" data-nav-page="venue" class="dropdown-nav-item w-full text-left px-3.5 py-2 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-white transition-colors" data-i18n="nav.venue">Venue</button>
-              <button type="button" role="menuitem" data-nav-page="archive" class="dropdown-nav-item w-full text-left px-3.5 py-2 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-white transition-colors" data-i18n="nav.archive">Previous Conferences</button>
+              <button type="button" role="menuitem" data-nav-page="archive" class="dropdown-nav-item w-full text-left px-3.5 py-2 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-white transition-colors" data-i18n="nav.archive">Past Conferences</button>
               <button type="button" role="menuitem" data-nav-page="history" class="dropdown-nav-item w-full text-left px-3.5 py-2 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-white transition-colors" data-i18n="nav.history">History</button>
               <div class="pt-2 mt-1.5 border-t border-white/10">
                 <button
@@ -652,7 +652,7 @@
                     href="#archive"
                     class="inline-flex items-center gap-2 text-sm font-semibold text-amber-300 hover:text-amber-200 transition-colors"
                   >
-                    <span data-i18n="about.archiveLink">Explore Previous Conferences &amp; HSSE Archive</span>
+                    <span data-i18n="about.archiveLink">Explore Past Conferences &amp; Proceedings</span>
                     <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                       <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
                     </svg>
@@ -2403,34 +2403,16 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <!-- Section Header -->
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
-          <div class="max-w-3xl">
-            <span class="inline-block text-xs font-bold uppercase tracking-widest text-tealbrand mb-2" data-i18n="archive.eyebrow">
-              Historical Archive
-            </span>
-            <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-navy tracking-tight mb-3" data-i18n="archive.title">
-              Previous Conferences
-            </h2>
-            <p class="text-slate-600 text-base leading-relaxed" data-i18n="archive.subtitle">
-              Explore archived editions of the International Congress Energy and the Environment in Opatija, preserved from the former Croatian Solar Energy Association website (www.hsse.hr) via the Internet Archive.
-            </p>
-          </div>
-          <div class="shrink-0">
-            <a
-              href="https://web.archive.org/web/*/www.hsse.hr/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-navy hover:bg-navy-light text-white text-sm font-semibold shadow-sm transition-colors"
-            >
-              <svg class="w-4 h-4 text-amber-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-              </svg>
-              <span data-i18n="archive.browseAll">Browse Full HSSE Web Archive</span>
-              <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-              </svg>
-            </a>
-          </div>
+        <div class="max-w-3xl mb-10">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-tealbrand mb-2" data-i18n="archive.eyebrow">
+            Historical Archive
+          </span>
+          <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-navy tracking-tight mb-3" data-i18n="archive.title">
+            Past Conferences
+          </h2>
+          <p class="text-slate-600 text-base leading-relaxed" data-i18n="archive.subtitle">
+            Explore past editions and downloadable proceedings of the International Congress Energy and the Environment in Opatija, alongside EuroSun 2012.
+          </p>
         </div>
 
         <!-- Proceedings Article Search (Pagefind index in /pagefind, built by scripts/build-search-index.mjs) -->
@@ -2646,7 +2628,7 @@
           </article>
 
           <!-- 2010 — 22nd Congress (Downloadable Vol. I & Vol. II PDFs) -->
-          <article class="rounded-2xl bg-white border border-slate-200/90 p-5 shadow-sm hover:shadow-md hover:border-tealbrand/40 transition-all flex flex-col justify-between">
+          <article id="archive-ee2010" class="rounded-2xl bg-white border border-slate-200/90 p-5 shadow-sm hover:shadow-md hover:border-tealbrand/40 transition-all flex flex-col justify-between scroll-mt-24">
             <div>
               <div class="flex items-center justify-between gap-2 mb-3">
                 <span class="font-display text-2xl font-extrabold text-navy">2010</span>
@@ -2693,7 +2675,7 @@
           </article>
 
           <!-- 2008 — 21st Congress -->
-          <article class="rounded-2xl bg-white border border-slate-200/90 p-5 shadow-sm hover:shadow-md hover:border-tealbrand/40 transition-all flex flex-col justify-between">
+          <article id="archive-ee2008" class="rounded-2xl bg-white border border-slate-200/90 p-5 shadow-sm hover:shadow-md hover:border-tealbrand/40 transition-all flex flex-col justify-between scroll-mt-24">
             <div>
               <div class="flex items-center justify-between gap-2 mb-3">
                 <span class="font-display text-2xl font-extrabold text-navy">2008</span>
@@ -3012,7 +2994,7 @@
             <li><a href="#topics" class="hover:text-white transition-colors" data-i18n="nav.topics">Topics</a></li>
             <li><a href="#authors" class="hover:text-white transition-colors" data-i18n="nav.authors">Authors</a></li>
             <li><a href="#history" class="hover:text-white transition-colors" data-i18n="nav.history">History</a></li>
-            <li><a href="#archive" class="hover:text-white transition-colors" data-i18n="nav.archive">Previous Conferences</a></li>
+            <li><a href="#archive" class="hover:text-white transition-colors" data-i18n="nav.archive">Past Conferences</a></li>
             <li>
               <a
                 href="https://web.archive.org/web/*/www.hsse.hr/"
@@ -3242,7 +3224,7 @@
           'nav.registration': 'Registration',
           'nav.committees': 'Committees',
           'nav.venue': 'Venue',
-          'nav.archive': 'Previous Conferences',
+          'nav.archive': 'Past Conferences',
           'nav.history': 'History',
           'nav.contact': 'Contact',
           'nav.cta': 'Submit / Register',
@@ -3318,10 +3300,9 @@
           'sub.archive.2016': 'EE 2016 (25th) ↗',
           'sub.archive.2014': 'EE 2014 (24th) ↗',
           'sub.archive.2012': 'EE 2012 (23rd) ↗',
-          'sub.archive.all': 'Full HSSE Archive ↗',
-          'sub.archive.2010': 'EE 2010 (22nd) ↗',
           'sub.archive.eurosun': 'EuroSun 2012 ↗',
-          'sub.archive.early': 'EE 2004–2010',
+          'sub.archive.2010': 'EE 2010 (22nd)',
+          'sub.archive.2008': 'EE 2008 (21st)',
 
           'sub.contact.secretariat': 'Secretariat',
           'sub.contact.copy': 'Copy Email',
@@ -3343,7 +3324,7 @@
           'about.hPoint2': "Longstanding scientific cooperation with RITEH's Department of Thermodynamics and Energy Engineering.",
           'about.hPoint3': 'Revitalized for 2027 with modern peer-review standards, digital proceedings, and emerging net-zero tracks.',
           'about.zteLink': 'Department of Thermodynamics & Energy Engineering (ZTE — RITEH)',
-          'about.archiveLink': 'Explore Previous Conferences & HSSE Archive',
+          'about.archiveLink': 'Explore Past Conferences & Proceedings',
 
           'zte.eyebrow': 'About • Co-Organizing Department (RITEH)',
           'zte.title': 'Department of Thermodynamics and Energy Engineering (ZTE)',
@@ -3636,8 +3617,8 @@
           'venue.acc.disclaimer': 'Note: All properties listed above are independent recommendations in Rijeka (not affiliated with the conference organizer). Indicative nightly rates are based on late-November 2026 reference checks; actual October 2027 rates depend on booking dates and availability.',
 
           'archive.eyebrow': 'Historical Archive',
-          'archive.title': 'Previous Conferences',
-          'archive.subtitle': 'Explore archived editions of the International Congress Energy and the Environment in Opatija, preserved from the former Croatian Solar Energy Association website (www.hsse.hr) via the Internet Archive.',
+          'archive.title': 'Past Conferences',
+          'archive.subtitle': 'Explore past editions and downloadable proceedings of the International Congress Energy and the Environment in Opatija, alongside EuroSun 2012.',
           'archive.browseAll': 'Browse Full HSSE Web Archive',
           'archive.searchTitle': 'Search the Proceedings',
           'archive.searchDesc': 'Find papers from the EE 2008–2016 proceedings and EuroSun 2012 by author name, article title or keyword.',
@@ -3826,10 +3807,9 @@
           'sub.archive.2016': 'EO 2016 (25.) ↗',
           'sub.archive.2014': 'EO 2014 (24.) ↗',
           'sub.archive.2012': 'EO 2012 (23.) ↗',
-          'sub.archive.all': 'Cijela arhiva HSSE-a ↗',
-          'sub.archive.2010': 'EO 2010 (22.) ↗',
           'sub.archive.eurosun': 'EuroSun 2012 ↗',
-          'sub.archive.early': 'EO 2004.–2010.',
+          'sub.archive.2010': 'EO 2010 (22.)',
+          'sub.archive.2008': 'EO 2008 (21.)',
 
           'sub.contact.secretariat': 'Tajništvo',
           'sub.contact.copy': 'Kopiraj e-mail',
@@ -5996,12 +5976,13 @@
             { id: 'accommodation', labelKey: 'sub.venue.hotels', angle: 288, left: 9, top: 37, section: 'accommodation' }
           ],
           archive: [
-            { id: 'all-editions', labelKey: 'sub.archive.overview', angle: 0, left: 50, top: 7, section: 'archive' },
-            { id: 'ee2016', labelKey: 'sub.archive.2016', angle: 60, left: 84, top: 27, href: 'proceedings/ZBORNIK_EE2016.pdf' },
-            { id: 'ee2014', labelKey: 'sub.archive.2014', angle: 120, left: 84, top: 73, href: 'proceedings/ZBORNIK_EE2014.pdf' },
-            { id: 'wayback', labelKey: 'sub.archive.all', angle: 180, left: 50, top: 93, href: 'https://web.archive.org/web/*/www.hsse.hr/' },
-            { id: 'eurosun2012', labelKey: 'sub.archive.eurosun', angle: 240, left: 16, top: 73, href: 'proceedings/Eurosun2012/index.htm' },
-            { id: 'ee2012', labelKey: 'sub.archive.2012', angle: 300, left: 16, top: 27, href: 'proceedings/EE12-zbornik.pdf' }
+            { id: 'all-editions', labelKey: 'sub.archive.overview', angle: 0, left: 50, top: 8, section: 'archive' },
+            { id: 'ee2016', labelKey: 'sub.archive.2016', angle: 51, left: 83, top: 24, href: 'proceedings/ZBORNIK_EE2016.pdf' },
+            { id: 'ee2014', labelKey: 'sub.archive.2014', angle: 103, left: 91, top: 59, href: 'proceedings/ZBORNIK_EE2014.pdf' },
+            { id: 'ee2012', labelKey: 'sub.archive.2012', angle: 154, left: 68, top: 88, href: 'proceedings/EE12-zbornik.pdf' },
+            { id: 'eurosun2012', labelKey: 'sub.archive.eurosun', angle: 206, left: 32, top: 88, href: 'proceedings/Eurosun2012/index.htm' },
+            { id: 'ee2010', labelKey: 'sub.archive.2010', angle: 257, left: 9, top: 59, section: 'archive', focus: '#archive-ee2010' },
+            { id: 'ee2008', labelKey: 'sub.archive.2008', angle: 309, left: 17, top: 24, section: 'archive', focus: '#archive-ee2008' }
           ],
           history: [
             { id: 'chronology', labelKey: 'sub.history.all', angle: 0, left: 50, top: 7, section: 'history', onEnter: () => applyHistoryFilter('all') },
