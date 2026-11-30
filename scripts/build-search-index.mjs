@@ -19,24 +19,22 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const outputPath = path.join(root, 'pagefind');
 
 // "Bošnjaković" -> "Bosnjakovic", so visitors can search without Croatian diacritics.
-const fold = (s) =>
+// "đ" has no Unicode decomposition, so both common spellings are indexed: "Đurđević" -> "Djurdjevic", "Durdevic".
+const fold = (s, d) =>
   s
     .normalize('NFKD')
     .replace(/[̀-ͯ]/g, '')
-    .replace(/đ/g, 'dj')
-    .replace(/Đ/g, 'Dj');
+    .replace(/đ/g, d)
+    .replace(/Đ/g, d.toUpperCase().slice(0, 1) + d.slice(1));
 
-const withFolded = (s) => {
-  const f = fold(s);
-  return f === s ? s : `${s} ${f}`;
-};
+const withFolded = (s) => [...new Set([s, fold(s, 'dj'), fold(s, 'd')])].join(' ');
 
 const { articles } = JSON.parse(await readFile(path.join(root, 'search', 'articles.json'), 'utf8'));
 
 const { index, errors } = await pagefind.createIndex({
   forceLanguage: 'en',
-  // Keeps "PV/T", "CO2", "ISO 9459-2" etc. searchable as written.
-  includeCharacters: '/-',
+  // Keeps "PV/T" searchable as written. Hyphens still split words, so "Međimurec" finds "Gaurina-Međimurec".
+  includeCharacters: '/',
 });
 if (errors.length) throw new Error(errors.join('\n'));
 

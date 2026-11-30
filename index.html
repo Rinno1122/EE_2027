@@ -7032,6 +7032,25 @@
           .join(' ');
       }
 
+      // When a query word has no match at all, Pagefind falls back to a shorter indexed word that starts
+      // the query word (e.g. "Bukovac" -> author initial "B."). Pagefind requires every word to match, so a
+      // genuine match for each word must appear in the top result; if one doesn't, the results are fallbacks.
+      const foldText = (s) =>
+        String(s || '').toLowerCase().replace(/đ/g, 'd').normalize('NFKD').replace(/[̀-ͯ]/g, '');
+      const wordsOf = (s) => foldText(s).split(/[^\p{L}\p{N}/]+/u).filter(Boolean);
+      function hasGenuineMatch(meta, term) {
+        const text = [meta.titleEn, meta.titleHr, meta.authors, meta.keywordsEn, meta.keywordsHr, meta.edition].join(' ');
+        const words = wordsOf(text).concat(wordsOf(text.replace(/đ/g, 'dj').replace(/Đ/g, 'Dj')));
+        return wordsOf(term).every((t) => {
+          const need = Math.max(Math.min(3, t.length), t.length - 3); // allows stemming: "pumps" ~ "pump"
+          return words.some((w) => {
+            let i = 0;
+            while (i < w.length && i < t.length && w[i] === t[i]) i++;
+            return i === t.length || i >= need;
+          });
+        });
+      }
+
       function setStatus(msg) {
         statusEl.textContent = msg || '';
       }
@@ -7108,14 +7127,20 @@
           const term = query ? trimEndings(query) : null;
           const search = await pf.debouncedSearch(term, opts, 200);
           if (search === null || id !== runId) return;
-          current = { results: search.results, data: [], shown: 0, query: term || '' };
-          if (!search.results.length) {
+          let results = search.results;
+          if (term && results.length) {
+            const top = await results[0].data();
+            if (id !== runId) return;
+            if (!hasGenuineMatch(top.meta || {}, term)) results = [];
+          }
+          current = { results, data: [], shown: 0, query: term || '' };
+          if (!results.length) {
             listEl.innerHTML = '';
             moreBtn.classList.add('hidden');
             setStatus(t().none);
             return;
           }
-          setStatus(t().count(search.results.length));
+          setStatus(t().count(results.length));
           await showMore();
         } catch (err) {
           console.error('Article search error:', err);
